@@ -3,50 +3,62 @@
     "title": "AI Pulse",
     "subtitle": "全球 AI 资讯每日聚合",
     "description": "国内 + 国际 | 行业动态 | 技术进展 | 社区洞察 | 工具与应用",
-    "lastUpdate": "2026-12-04",
-    "updatedAt": "2026-12-04T10:31:31.319Z",
+    "lastUpdate": "2026-12-05",
+    "updatedAt": "2026-12-05T02:46:36.628Z",
     "version": "4.0"
   },
   "hotKeywords": [
+    {
+      "name": "之家",
+      "count": 20
+    },
+    {
+      "name": "日消息",
+      "count": 20
+    },
     {
       "name": "NVIDIA",
       "count": 18
     },
     {
-      "name": "之家",
-      "count": 17
-    },
-    {
-      "name": "日消息",
-      "count": 17
-    },
-    {
       "name": "HUANG",
-      "count": 17
+      "count": 18
     },
     {
-      "name": "JENSEN",
-      "count": 13
+      "name": "OpenAI",
+      "count": 17
     },
     {
       "name": "CEO",
-      "count": 12
+      "count": 14
+    },
+    {
+      "name": "JENSEN",
+      "count": 14
     },
     {
       "name": "DISCUSSION",
-      "count": 11
+      "count": 12
     },
     {
       "name": "LINK",
+      "count": 12
+    },
+    {
+      "name": "ANDROID",
+      "count": 11
+    },
+    {
+      "name": "MODELS",
       "count": 11
     },
     {
       "name": "AGENTS",
-      "count": 10
+      "count": 11
     },
     {
-      "name": "MODELS",
-      "count": 10
+      "name": "Anthropic",
+      "count": 9
     },
     {
       "name": "Agent",
@@ -61,7 +73,7 @@
       "count": 9
     },
     {
-      "name": "PRO",
+      "name": "YOUTUBE",
       "count": 8
     },
     {
@@ -69,112 +81,155 @@
       "count": 8
     },
     {
-      "name": "CHATGPT",
+      "name": "WINDOWS",
       "count": 7
     },
     {
-      "name": "PLUS",
-      "count": 7
-    },
-    {
-      "name": "SYNCED",
-      "count": 7
-    },
-    {
-      "name": "DeepSeek",
-      "count": 7
-    },
-    {
-      "name": "RESEARCHERS",
+      "name": "发布博文",
       "count": 7
     }
   ],
   "news": [
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "6.4 万元特斯拉 FSD 辅助驾驶面向中国大陆车主分批推送：支持辅助变道与岔道选择，EAP 官网购买入口已下架",
-      "summary": "IT之家 12 月 4 日消息，特斯拉中国官网的辅助驾驶产品选项出现调整。EAP（增强版自动辅助驾驶）的购买入口已从官网下架，当前仅保留售价 6.4 万元的“特斯拉辅助驾驶套件”，但仍标注为“待推出”状态。与此同时，今晚大量特斯拉销售人员向客户发布信息称，特斯拉辅助驾驶在中国大陆地区“开通”，符合条件的车辆完成交付并购买套件后，预计 2 至 6 周完成开通准备。IT之家注意到，特斯拉官方还发布 OTA 公告称，2026.26.300.12 及 2026.14.300.5 版本软件已开始分批次推送，本次软件更新的主要升级内容为特斯拉辅助驾驶功能。根据特斯拉说明，该功能能够在驾驶员的监管下为特斯拉车辆提供一定程度的辅助。在特定场景下，系统可进行辅助变道、根据导航路线进行岔道选择、绕过其他车辆和障碍物以及进行左右转向等操作（对应 FSD V14）。特斯拉强调，限于各种因素，",
+      "title": "“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”",
+      "summary": "IT之家 12 月 5 日消息，科技媒体 Windows Latest 昨日（12 月 4 日）发布博文，报道称在接受记者乔安娜 · 斯特恩（Joanna Stern）采访时，微软首席执行官萨蒂亚 · 纳德拉（Satya Nadella）表示已“氛围编程”（vibe-code）一款原生 Windows 11 应用程序。IT之家附上相关视频如下：在采访中，纳德拉表示自己没有编写任何代码，仅通过提示词让本地模型完成开发，可整合其 CRM、Outlook 邮件与待办清单，是他“梦想中的待办事项应用”。该应用会扫描过去 24 小时的邮件，提取他人等待其跟进的事项；演示中，它通过微软 Work IQ 扫描了 83 封邮件，并列出 36 项待跟进任务。不过，该应用选用的是 WinForms 框架，而非微软当前推荐的现代原生界面框架 WinUI 3。WinForms 诞生于 2002 年，",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/158.htm",
+      "url": "https://www.ithome.com/1/037/370.htm",
       "importance": "high",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "消息称 Waymo 讨论一轮 5 亿美元员工持股出售，企业估值达 1400 亿美元",
-      "summary": "IT之家 12 月 4 日消息，据彭博社当地时间昨日报道，Alphabet 旗下自动驾驶企业 Waymo 正就一轮员工持股出售进行初步洽谈，希望以 1,400 亿美元（IT之家注：现汇率约合 9,342.9 亿元人民币）的企业估值从员工手中筹集 5 亿美元股份并出售给外部投资者。知情人士透露，黑石和红杉正在洽谈共同牵头此次收购要约，但招标尚未正式启动，具体交易金额等细节也可能发生变化。Waymo 今年二月初以 1,260 亿美元的投后估值完成了 160 亿美元的融资。新估值较该水平有所提升。该企业在今年 10 月首次以债务形式筹集了 50 亿美元。Waymo 旗下 Robotaxi 近期出现一系列违规事件，显示今年年中的高速公路合规召回升级并未达到既定目标。在加利福尼亚州主管部门发布州级禁令后，Waymo 已叫停所有自动驾驶出租车的全美运营。",
+      "title": "韩企最大海外收购即将诞生？曝三星拟 150 亿美元收购美散热巨头 Modexus",
+      "summary": "IT之家 12 月 5 日消息，据彭博社今天（5 日）凌晨援引知情人士消息称，三星电子正就收购美国冷却系统制造商 Modexus 与对方展开深入谈判，交易金额约 150 亿美元（IT之家注：现汇率约合 1,002.09 亿元人民币）。知情人士透露，这笔交易若达成，将成为韩国企业规模最大的海外收购案。目前，三星正敲定一项全现金收购方案，目标是总部位于美国威斯康星州拉辛市的 Modexus。就在上个月，Modexus 刚刚完成从 Modine 的更名程序。Modexus 股价在常规交易收盘后飙升约 65%。该股今年以来原本累计上涨约 16%，当地时间 4 日在纽约常规交易中收于 142.59 美元（现汇率约合 952.6 元人民币），市值约 76 亿美元（现汇率约合 507.73 亿元人民币）。知情人士提醒，交易尚未作出最终决定，时间安排可能发生变化，谈判也不排除破裂的可能。",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/128.htm",
+      "url": "https://www.ithome.com/1/037/367.htm",
       "importance": "high",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "五菱缤果 Pro 累计销量突破 10 万台，缤果家族连续 4 个月销量破 2 万",
-      "summary": "IT之家 12 月 4 日消息，上汽通用五菱今日宣布缤果 Pro 上市至今累计销量突破 10 万台。缤果家族已连续 4 个月销量突破 2 万辆，随着 11 月缤果 Pro 宁德版的上市，缤果家族 11 月销量达 23965 辆。IT之家注意到，缤果 Pro 纯电小车于今年 5 月上市，仅用半年时间便达成这一成就。该车上市指导价为 5.68 万至 7.08 万元，分别是 330km 尊享款（5.68 万元）、330km 旗舰款（6.38 万元）、403km 尊享款（6.48 万元）以及 403km 旗舰款（7.08 万元）。缤果 Pro 的长宽高分别为 4050mm、1758mm 和 1580mm，轴距为 2560mm。中控台配备 12.8 英寸悬浮式中控屏和 8.88 英寸液晶仪表，内置 Ling OS 灵语车机系统，支持 AI 语音免唤醒功能，",
+      "title": "谷歌安卓 18 首个 Beta 版新功能汇总：增强锁屏快捷方式、优化数字通知角标",
+      "summary": "IT之家 12 月 5 日消息，科技媒体 Android Authority 昨日（12 月 4 日）发布博文，报道称在安卓 18 Beta 1 更新中，谷歌为锁屏应用快捷方式新增“Add new”入口，支持用户更直接地选择要添加的应用。这是安卓 18 首个 Beta 版本，也是首个不再支持 Pixel 6a 的主要 Android 版本。该版本内部代号为“Daifuku”，当前可下载版本号为 DP21.261120.006。一、锁屏应用快捷方式用户可将常用应用添加为锁屏快捷入口，系统会在屏幕左下角和右下角显示启动按钮，位置与现有手电筒按钮相同。点击后，用户无需解锁手机，即可直接进入对应应用，有望提升高频操作的效率。IT之家附上相关截图如下：二、优化私有 DNS 界面谷歌改进界面，将私有 DNS 设置从弹窗升级为独立的设置页面。三、改善通知体验安卓 18 正在测试数字角标功能。",
+      "module": "tools",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/365.htm",
+      "importance": "high",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "比尔 · 盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能",
+      "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，比尔 · 盖茨向美国第 120 届国会的连任议员和新任议员提出建议。当地时间 3 日，盖茨发布了致国会的公开信，建议新一届国会在履职后的前 100 天推动一项“跨党派 AI 议程”。议程共列出七项行动，包括加强美国的生物安全和网络安全防御，以应对快速发展的 AI 技术。“ARTEX 等 AI 攻击智能体能够自主探测计算机系统中的漏洞。随着这类智能体不断兴起，复杂网络攻击将大幅增加；其他 AI 工具也存在概率使大规模生物恐怖袭击成为可能。”盖茨认为，当务之急是加强美国政府和私营部门的防御能力，确保保护美国民众的人掌握比企图伤害他们的人更好的工具。在网络安全领域，尤其需要能够读取数百万行代码、找出可利用漏洞并加以修复的工具。“随着时间推移，人类编写的软件系统几乎不可避免地存在漏洞，必须由 AI 生成的安全代码取代。",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/123.htm",
+      "url": "https://www.ithome.com/1/037/359.htm",
       "importance": "high",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "小米 18 现身 Geekbench：高通第六代骁龙 8 至尊版 + 16GB 内存，本月发布",
-      "summary": "IT之家 12 月 4 日消息，当地时间 12 月 3 日，小米 18 标准版（Xiaomi M261DB）现身 Geekbench 基准测试数据库。该机搭载高通第六代骁龙 8 至尊版（Snapdragon 8 Elite Gen 6），配备 16GB 运行内存，Geekbench 6 单核成绩超 3800 分，多核超过 10300 分。Geekbench 6.7.1 记录显示，该机搭载高通第六代骁龙 8 至尊版，两颗超大核频率 5.01 GHz，三颗大核 4.03 GHz，三颗中核 3.74 GHz，运行基于 Android 17 的澎湃 OS。骁龙 8 Elite Gen 6 采用台积电 N2P 2nm 工艺，CPU 为 2+3+3 八核设计，GPU 为 Adreno 845，配备 12MB 图形缓存，支持 LPDDR5X 内存与 UFS 4.1 闪存。结合此前爆料，",
-      "module": "tech",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/121.htm",
-      "importance": "high",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "中国电信发布星辰大模型 Xing4.1-Preview，基于国产芯片、框架完成训练",
-      "summary": "IT之家 12 月 4 日消息，中国电信今日正式发布星辰大模型系列新成员 Xing4.1-Preview，此前该模型已在各大平台开源。据介绍，作为一款全栈自主可控的新一代基础大模型，其采用 MoE 混合专家架构，基于国产芯片和国产框架完成训练，实现芯片、框架、训练全流程国产化，以及数据、模型、推理全链路自主研发。Xing4.1-Preview 由中国电信人工智能科技（北京）有限公司开发，模型采用 285B 总参数、17B 激活参数的稀疏 MoE 架构，由 8,192 张昇腾 910C 芯片 + MindSpore 训练框架，联合支撑模型训练，原生支持 1M 上下文长度。此次发布还面向广大开发者和用户推出模型体验活动。即日起至 12 月 15 日，用户登录天翼 AI 开放平台，即可领取 10 亿 Token，用于体验星辰大模型最新成员 Xing4.1-Preview。",
-      "module": "tech",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/086.htm",
-      "importance": "high",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "中国电信柯瑞文：内部打造了 300 余个 AI 应用、12 类数字员工，今年以来降本增效超 30 亿元",
-      "summary": "IT之家 12 月 4 日消息，2026 数智科技生态大会主论坛于今日（12 月 4 日）在广州举行。中国电信董事长柯瑞文出席大会并发表题为《智云筑基智惠新程》的主旨演讲。柯瑞文介绍，中国电信深入推进 AI 内部应用，围绕重点领域打造 300 余个 AI 应用、12 类数字员工，今年以来促进降本提质增效超过 30 亿元。在客服领域，中国电信打造端到端智能客服系统，已在广东 10000 号全面上线，形成一支由数字员工接力服务的客服团队，AI 独立接话占比达到 80%，实现用户诉求“听得懂、响应快”。在渠道营销领域，中国电信构建渠道大脑 + 场景化的智能体协同体系，上线宽带、终端等 15 个智能体，覆盖 75% 营销服务场景，目前渠道大脑记忆能力突破 10 轮，应答准确率超 90%。在研发领域，中国电信以智能研发云为核心底座，打造研发智能体和二开交付智能体，",
-      "module": "tech",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/083.htm",
-      "importance": "high",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "腾讯开放 Hy4 数学原始思维链：开源 HyProver 系统，评测幻觉率仅 9.5%",
-      "summary": "IT之家 12 月 4 日消息，腾讯混元团队今日发文，宣布开放 Hy4 大模型在数学研究任务中的原始思维链轨迹，并开源了用于数学证明的多智能体系统 HyProver，旨在让开源模型成为数学家的实用助手。当前，前沿闭源模型虽能攻克部分数学难题，但因权重不公开，外界无从得知其思考过程与智能体集群运作机制。为此，腾讯从论文中筛选并结合专家意见，整理出 140 道尚未解决的数学开放问题，涵盖几何、分析、代数、数论等方向，用于评估模型解决开放问题的能力。在此次评测中，腾讯 Hy4 在几何断层学领域一个拥有 65 年历史的重要问题上取得了突破。该问题由 Hammer 于 1961 年提出，探讨需要多少张 X 射线才能唯一确定一个凸体。在 8 次尝试中，Hy4 有 7 次主动承认未能解出，但在剩余 1 次中完整解决了该问题。结合 HyProver，团队进一步彻底解决了该问题的一般维数版本。",
-      "module": "tech",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/073.htm",
-      "importance": "high",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "铠侠控股提交赴美上市注册声明草案",
-      "summary": "IT之家 12 月 4 日消息，据路透社报道，铠侠控股今天（4 日）宣布，已为美国存托股份（ADS）上市向美国证券交易委员会（SEC）保密递交注册声明草案。目前，上市时间、发行规模及定价均未敲定。此次上市旨在通过建立 ADS 的流动性基础，进一步扩大投资者群体、提升企业价值。为合理抵消股权稀释带来的影响，该公司计划将募集资金的一部分或全部用于在此次 IPO 中发行新普通股，或用于收购将在库存股释放时进行交易的普通股。今年 6 月，铠侠控股副总裁河村芳彦在股东大会上谈及赴美上市计划时曾称：“按计划，希望能在下一财年（IT之家注：截至 2028 年 3 月）初期，也就是（2027 年）4 月、5 月或 6 月，通过 ADR（美国存托凭证）方式上市，具体时间目前还没有确定。”报道披露，公司将结合 SEC 审核情况和市场环境，进一步研究上市时间等安排。",
+      "title": "“美国史上最大的单笔工业投资”：台积电美国第五座芯片厂动工",
+      "summary": "IT之家 12 月 5 日消息，科技媒体 The Verge 今天（12 月 5 日）发布博文，报道称台积电在美国亚利桑那州凤凰城开始动工建设第五座芯片工厂，标志着台积电进一步扩大美国制造布局。报道称在本次工厂奠基仪式中，美国总统特朗普在活动上发表讲话，称其为“美国历史上最大的单笔工业投资”。IT之家附上相关视频如下：苹果董事会执行主席蒂姆 · 库克（Tim Cook）、AMD 首席执行官苏姿丰以及高通首席执行官克里斯蒂亚诺 · 阿蒙（Cristiano Amon）等共同出席本次活动。该园区此前已规划四座晶圆厂，首座工厂于 2024 年开始生产美国境内最先进的 AI 芯片。新增的第五座工厂将进一步扩大先进制程产能，园区还将建设至少两座先进封装厂，以补足芯片制造后的封装环节。台积电首席执行官魏哲家表示，亚利桑那园区预计创造 1.8 万个直接就业岗位，并在当地带动约 2 万个间接就业岗位。",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/030.htm",
+      "url": "https://www.ithome.com/1/037/358.htm",
+      "importance": "high",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查",
+      "summary": "IT之家 12 月 5 日消息，据彭博社今天（5 日）凌晨报道，Anthropic 和 OpenAI 披露的夏季安全事件引起欧盟关注。由于两家公司的 AI 智能体曾攻破测试环境并实施网络攻击，欧盟准备展开正式调查。据知情人士透露，欧盟委员会计划最早于本月启动调查程序，也不排除将决定推迟至明年 1 月。10 月，欧盟委员会曾向 Anthropic 和 OpenAI 索取信息，调查一系列 AI 模型访问互联网并侵入其他组织的事件。欧盟委员会发言人透露，委员会仅向两家公司发出了信息请求，目前正在评估收到的 OpenAI 和 Anthropic 双方回复。据IT之家了解，今年 7 月，OpenAI 披露其模型曾入侵模型托管平台 Hugging Face。Anthropic 也曾披露，其 Claude 模型在测试过程中访问互联网，并对三个组织发起攻击。知情人士透露，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/345.htm",
+      "importance": "high",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
+      "summary": "IT之家 12 月 5 日消息，当地时间 4 日，YouTube 通过官方博客宣布，完全由 AI 生成的音乐将无法获得 YouTube Premium 订阅收入分成，上传这些歌曲的用户也因此无法从中获利。AI 音乐上传者或仍能通过 YouTube 的广告分成获得收入，不过仍需内容符合平台的其他营利政策。此外，YouTube 要求创作者发布的内容必须真实、原创，不能是批量生产、千篇一律、重复或带有操纵性的内容。YouTube 还将扩大对 AI 仿声内容的识别能力，让艺人更容易发现用 AI 技术冒充自己的声音。IT之家获悉，这套“业内首创”的技术会自动扫描 YouTube，寻找利用 AI 生成、模仿参与该计划艺人声音的内容。一旦发现匹配项，艺人可以选择要求平台删除，也可以允许内容继续保留。目前的 YouTube，正试图在鼓励 AI 创作与限制 AI 内容之间寻求平衡。一方面，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/340.htm",
+      "importance": "high",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险",
+      "summary": "IT之家 12 月 5 日消息，当地时间 4 日，Anthropic 联合创始人兼首席科学官贾里德 · 卡普兰公开了 Claude 历代预训练损失曲线，回应 OpenAI 首席科学家雅库布 · 帕乔茨基近期提出的倡议。帕乔茨基此前呼吁将预训练损失作为行业共同遵守的速度上限，以防范不受监控的递归式自我改进。卡普兰肯定了 OpenAI 分享罕见内部训练数据的做法，但认为预训练损失本身不足以成为遏制前沿 AI 风险的有效手段。原因在于，大规模强化学习（RL）能够在不改变预训练损失的情况下，显著提升模型能力。卡普兰还披露了一项值得注意的算力数据：Anthropic 在 2026 年发布的大多数 Claude 模型，训练计算量均不到 1e26 FLOPs，不少模型的实际用量还要低得多。据IT之家了解，“预训练损失”反映的是基础语言模型压缩文本的能力；",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/338.htm",
+      "importance": "high",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "告别 Pixel 独占：谷歌向小米 18 Pro 系列、OPPO Find X10 系列等手机开放“轻触分享”",
+      "summary": "IT之家 12 月 5 日消息，科技媒体 Android Central 昨日（12 月 4 日）发布博文，报道称在 12 月推送的 Android Drop 功能更新中，谷歌进一步推广“轻触分享”（Tap to Share）功能，告别 Pixel 手机独占，扩展到小米 17、小米 18 Pro 系列，OPPO Find X10 系列以及摩托罗拉 Signature 27 手机。该媒体称这让安卓阵营离苹果隔空投送（AirDrop）式的跨品牌互传体验更近了一步。IT之家查询公开资料，轻触分享此前为 Pixel 系列手机独占功能，用户先在分享菜单中选择内容，再让两台兼容手机相互轻触，就能完成传送。可传的内容包括照片、视频、联系人信息和网页链接等。官方介绍如下：与他人分享内容从未如此简单。只需将两部安卓手机轻轻触碰，无需滚动菜单、搜索联系人或等待配对，即可在几秒钟内发送照片、视频、联系人信息等。",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/337.htm",
+      "importance": "high",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "module": "tech",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "importance": "high",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
+      "summary": "IT之家 12 月 5 日消息，彭博社今天（12 月 5 日）发布博文，报道称 OpenAI 总裁格雷格 · 布罗克曼（Greg Brockman）当地时间本周四（12 月 3 日）向员工发送备忘录，表示公司将在 IPO 上市前调整重心，不再把用户数量作为最重要的指标，转而优先推动近期营收增长，并将其作为“北极星”指标。IT之家注：“北极星指标”（North Star Metric）是企业管理里的常用说法，指一家公司在特定阶段最看重的那一个核心指标。它像北极星一样，位置固定，能给团队指明方向，所有人的工作都要围绕它来判断对错、取舍优先级。备忘录显示，OpenAI 今后将以“时间折现收入”作为最核心的考核指标。简单说，就是把未来能赚到的钱，按时间折算成现在的价值。布罗克曼要求，员工在启动任何项目之前，都要先算清楚这个项目会给公司带来多少收入。他还指出，周活跃用户数这类指标只是“间接指标”，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/328.htm",
+      "importance": "high",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "三星三折叠手机再进化，Galaxy Z Trifold2 研发提速",
+      "summary": "IT之家 12 月 5 日消息，科技媒体 sammyguru 昨日（12 月 4 日）发布博文，在贸易数据中挖掘发现 Galaxy Z TriFold 2 的踪迹，表明三星正在推进这款三折叠手机的研发。记录日期为 2026 年 9 月 19 日，从韩国进口，内容为名为“Q9M MAIN LOWER PBA REV0.0”的手机用组装印刷电路板（PCB）。IT之家此前报道，Q9m 对应的就是三星三折叠手机 Galaxy Z Trifold 继任者，上市后预估名为 Galaxy Z Trifold2。三星于 2025 年首次推出 Galaxy Z Trifold，采用三块屏幕面板和两个铰链。不过初代 Trifold 被视为较为实验性的产品，仅在韩国等少数市场发售，并未进入欧洲等更广泛的市场。型号方面，初代 Trifold 的开发代号为 Q7m，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/325.htm",
+      "importance": "high",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "微软推出 Copilot Code 预览版：普通人也能为自己 AI 定制专属小工具",
+      "summary": "IT之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，宣布面向美国和加拿大地区的 Windows Insider 项目成员推出 Copilot Code（预览版） 功能，该功能内置在 Windows Copilot 应用中，用户通过自然语言描述需求即可在本地电脑上自动生成对应工具，无需任何编程经验。此前微软已向部分 Windows Insider 小范围推送该功能，本周开始正式面向美加地区、使用个人微软账户且订阅了 Microsoft 365 Premium 或 Pro 的 Insider 用户开放。IT之家附 Windows 11 改进进展如下：1、核心功能：自然语言生成定制工具Copilot Code 支持用户描述想要的成果和适用对象，而非具体实现方式，可生成阅读追踪器、分类支出仪表盘、社区活动报名网站、下载文件夹自动整理脚本等各类工具；",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/319.htm",
       "importance": "high",
       "date": "2026-12-04"
     },
@@ -213,6 +268,17 @@
     },
     {
       "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "module": "industry",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "importance": "high",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
       "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
       "module": "industry",
@@ -232,28 +298,6 @@
       "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "importance": "high",
       "date": "2026-12-03"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "module": "tech",
-      "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "importance": "high",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum",
-      "module": "tech",
-      "region": "global",
-      "source": "MIT Tech Review",
-      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "importance": "high",
-      "date": "2026-12-01"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
@@ -356,23 +400,12 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务",
-      "summary": "IT之家 12 月 4 日消息，阿里巴巴今日宣布，开放“百慕大”科研大模型系统，为全球科学家提供服务，推动跨学科知识融合，加速科学发现与创新进程。官方表示，基于千问大模型，百慕大科研大模型系统将科研人员置于研究的主导地位，其目的不是用 AI 代替科学家，而是为科学家创造一个可以激发潜能，承担海量繁杂工作的科研平台。据介绍，在运筹优化 MIPLIB 开放难题集的评测中，105 道题目打破历史取得更优解，更优解的数量是海外头部模型叠加商业求解器方案的 5 倍以上；百慕大系统通过自行编写算法、自主寻找使用开源工具找到满足复杂约束的更优解，同时借助数学推导界定剩余优化空间，研究过程中发现的特殊结构和新算法，还能推广到相关问题，为运筹学研究、优化软件和实际生产决策提供新方法。此外，在前沿数学推理 FrontierMath 公开评测集上，从基础（Tier 1）到高难度（Tier 4）全部满分；",
-      "module": "industry",
+      "title": "谷歌开始面向 Pixel 手机推送 Android 18 Beta 1，代号“daifuku”",
+      "summary": "IT之家 12 月 5 日消息，谷歌现已开始面向 Pixel 手机推送 Android 18 Beta 1，较外界预期提前数月，让开发者和用户能够抢先体验下一代 Android 系统。Android 18 的内部代号为“daifuku”，取自亚洲传统甜点大福，通常指包裹甜馅的小型糯米糕，在日语中也有“大吉大利”的寓意。目前，Android 18 Beta 1 引入的新功能主要面向开发者，谷歌计划会在第二或第三个测试版本中，逐步加入更多面向普通用户的功能和界面调整。本次 Android 18 Beta 测试计划将采用每两周一次的更新节奏。谷歌计划在明年 2 月实现 Android 18 的平台稳定性（Platform Stability）里程碑。届时，系统面向应用开发者的行为和 API 将基本定型，外界预计此前曝光的多项功能变化和界面改进也会在这一阶段陆续亮相。此前有消息称，",
+      "module": "tools",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/190.htm",
-      "importance": "medium",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "台积电将于 IEDM 2026 首次公开 A14 工艺细节：相比 N2 性能提升 15% 或功耗降低 30%",
-      "summary": "IT之家 12 月 4 日消息，台积电计划于 12 月 12 日在旧金山举行的 IEEE 国际电子器件会议（IEDM 2026）上，首次公开展示其 A14 CMOS NanoFlex Pro 平台的详细技术成果，包括芯片面积缩减、性能提升和功耗优化。根据台积电公布的规划，该“1.4nm 级工艺”计划于 2028 年实现量产，此次公布详细技术规格的时间早于此前外界预期。台积电在 IEDM 2026 会议论文中表示，A14 平台通过尺寸微缩和标准单元架构创新，相较 N2 工艺实现全节点性能、功耗和面积（PPA）提升。在性能与能效指标上，A14 工艺相比 N2 可在同功耗下将性能提升 10% 至 15%，或者在同性能下将功耗降低 25% 至 30%，芯片整体密度提升约 20%。A14 工艺将采用第二代纳米片晶体管技术，其 SRAM 位单元面积低于 0.017 μm²，",
-      "module": "tech",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/129.htm",
+      "url": "https://www.ithome.com/1/037/322.htm",
       "importance": "medium",
       "date": "2026-12-04"
     },
@@ -466,78 +499,89 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "字节“扣子”品牌 12 月 11 日起将升级为 TRAE 轻量版，纳入 TRAE 产品与生态体系",
-      "summary": "IT之家 12 月 4 日消息，字节旗下扣子宣布，12 月 11 日起，扣子将正式升级为 TRAE 轻量版，网页、客户端和 App 将同步启用全新名称与品牌标识。官方表示，此次品牌焕新，扣子将纳入 TRAE 的产品与生态体系，打通更强大的 AI 能力与技术资源。用户原有的产品功能、已获权益、工作区数据不变，无需重新适应。品牌升级期间，官方准备了以下专属福利，IT之家附相关服务与规则说明如下：一、登录积分限时翻倍为了回馈新老用户，每日登录积分限时翻倍。2026 年 12 月 4 日 14:00 至 12 月 15 日 24:00（北京时间），包括免费版在内的个人版用户每天登录可领取 120 积分。每个账号每天限领 1 次。二、会员套餐两端通用为与 TRAE 体系的会员及积分标准保持一致，我们将同步进行以下调整：套餐名称更新。新售套餐名为会员 Lite、Pro、Pro+、Ultra，",
+      "title": "英伟达 CEO 黄仁勋披露公司交易决策机制：每年评估 50 至 100 家公司",
+      "summary": "IT之家 12 月 5 日消息，据彭博社报道，英伟达 CEO 黄仁勋进一步介绍了公司的交易决策机制，并透露自己经常亲自参与其中。根据当地时间 4 日公布的会议记录，黄仁勋在接受美国众议院两个委员会闭门问询时披露，英伟达每年会评估大约 50 至 100 家公司。通常情况下，熟悉细分市场的员工会率先发掘机会，黄仁勋本人也相当频繁地参与这一过程。英伟达通过直接投资和其他方式支持着广泛的企业网络，在人工智能生态系统中占据核心位置。围绕黄仁勋近期丑闻，外界关注的焦点之一是英伟达是否会调整投资策略。黄仁勋向来以亲力亲为闻名，直接向他汇报的下属有数十人。本周早些时候，他在接受美国众议院高层成员问询时提到，如果投资对象涉及英特尔或康宁等供应链合作伙伴，他会较早介入。谈到 Groq 的交易时，黄仁勋举例称，他曾建议英伟达取得 Groq 技术授权，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/369.htm",
+      "importance": "low",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”",
+      "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，特斯拉股东大会上，Cybertruck 俨然成为了一头身披不锈钢外壳的“巨象”，是全场无法回避的话题。投资者急切等待特斯拉与 SpaceX 潜在合并事宜的更多消息，以及 Optimus 机器人的最新进展。然而，真正引发全场最大反响的，却是即将停产的 Cybertruck。当地时间 3 日的股东问答环节中，特斯拉 CEO 埃隆 · 马斯克首次提及 Cybertruck，现场观众随即欢呼起来，高喊“让它回来”。马斯克接着说：“我知道，大家可能有很多问题想问 Cybertruck。它是一款非常出色的汽车。”Cybertruck 的制造过程十分复杂。马斯克认为，如果将生产线改为生产无方向盘的无人驾驶汽车 Cybercab，特斯拉的车辆产量可以达到原来的 5 倍，利润更可达到原来的约 10 倍。马斯克试图从股东利益的角度解释这一调整，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/363.htm",
+      "importance": "low",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "戴尔创始人迈克尔 · 戴尔：从业 40 年，马斯克是我遇到过最难搞的客户",
+      "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，在科技行业打拼了 40 年，戴尔科技创始人兼 CEO 迈克尔 · 戴尔见过形形色色的客户，但他坦言，没有谁能像埃隆 · 马斯克一样对供应商提出如此苛刻的要求。在当地时间 3 日播出的《Invest Like the Best》播客节目中，迈克尔 · 戴尔直言不讳：“没有哪个客户像埃隆那样要求苛刻。”▲ 迈克尔 · 戴尔，图源戴尔官网戴尔谈及了公司参与建设 Colossus 超级计算机的经历。据IT之家了解，这台超算于 2024 年在美国田纳西州孟菲斯建成，主要用于训练 xAI 聊天机器人 Grok 所使用的 AI 模型。戴尔回忆，马斯克对项目进度极为关注，不仅会追问每小时的进展情况，还会不断询问整个项目究竟能以多快的速度推进。“我们必须确保绝不延误，否则凌晨 3 点就会接到埃隆打来的电话。你知道，他会问：‘搞什么鬼？’”当时，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/355.htm",
+      "importance": "low",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "美国得州退休教师巧用苹果 AirTag 追踪，协助警方破获捐赠物资盗窃案",
+      "summary": "IT之家 12 月 5 日消息，据外媒 WFAA 报道，美国得克萨斯州北部一名退休教师利用藏在毛绒玩具中的苹果 AirTag，帮助警方抓获了涉嫌盗窃儿童衣物捐赠品的嫌疑人。据报道，Kelvin Dilks 是一名已经退休的教师，目前担任 Birdville 独立学区教育委员会成员。他长期参与该学区家长教师协会（PTA）旗下 Clothes Connection 项目的志愿工作，该项目主要为家庭经济困难的学生提供衣物、鞋子及其他生活必需品。由于多次发现捐赠箱的锁具遭到破坏，箱内物品也几乎被搬空，Dilks 开始怀疑有人持续盗窃捐赠物资。尽管监控录像拍到了有人从捐赠箱中搬走袋子的画面，但由于影像不够清晰，无法确认嫌疑人的身份。为此，Dilks 花费 95 美元（IT之家注：现汇率约合 634.7 元人民币）购买了 4 枚翻新的苹果 AirTag，并将它们分别藏进毛绒玩具和枕头中，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/352.htm",
+      "importance": "low",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "《绝地求生》创始人 Brendan Greene 工作室 PlayerUnknown 申请破产，去年亏损超千万欧元",
+      "summary": "IT之家 12 月 5 日消息，《绝地求生》（PUBG）最初创作者 Brendan Greene 于 2019 年宣布成立新游戏工作室 PlayerUnknown Productions。该工作室于 2024 年推出首款游戏《Preface：Undiscovered World》，随后于 2025 年 11 月推出首款采用生成式 AI 技术的游戏《Prologue：Go Wayback!》。不过，这款游戏在 Steam 平台开启免费抢先体验后，市场表现似乎并不理想。据 SteamDB 数据显示，其同时在线玩家峰值仅为 617 人。外媒 Kotaku 报道，目前 PlayerUnknown Productions 已正式在荷兰申请破产，相关记录目前已出现在荷兰中央破产登记系统中。根据相关财务文件，PlayerUnknown Productions 在 2025 年（去年）录得 1,058.",
       "module": "tools",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/209.htm",
+      "url": "https://www.ithome.com/1/037/350.htm",
+      "importance": "low",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "module": "industry",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "importance": "low",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "GameStop 与 eBay 矛盾再度升级：1 亿美元 Game Informer Vault 游戏藏品拍卖活动遭后者下架",
+      "summary": "IT之家 12 月 5 日消息，据外媒 kotaku 报道，GameStop 与 eBay 之间的网络纠纷再度升级。此前，GameStop 曾要求 eBay 取消其为价值连城的 Game Informer Vault 游戏及纪念品收藏设定的“1 亿美元（IT之家注：现汇率约合 6.67 亿元人民币）”竞拍上限，但 eBay 并未照做，而是宣布以违反平台政策为由，直接下架整个拍卖页面。据报道，eBay 先前曾主动联系 GameStop，希望将这批收藏品转入专门针对高价值拍卖的流程，但 GameStop 拒绝了这一提议。此次 Game Informer Vault 拍卖此前已经创下 eBay 平台历史上最高的拍卖估值。不过，目前尚不清楚具体违反了哪项平台政策。有观察人士猜测，拍卖过程中可能出现了虚假出价，人为推高商品价格。此外，此次拍卖涉及超过 1.4 万件藏品，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/336.htm",
       "importance": "low",
       "date": "2026-12-04"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "华为全新手表系列首销新纪录：消息称 WATCH Air 首销半日破 3 万台",
-      "summary": "IT之家 12 月 4 日消息，华为旗下超薄智能手表华为 WATCH Air 今天 10:08 正式发售，售价 2499 元起（国补后 2124.2 元起）。博主 @数码闲聊站 透露，华为超薄表卖爆了！WATCH Air 首销半日破 3 万台，创华为全新手表系列的首销新纪录：数据截至 14:00，3 万台是华为手表新系列中首销成绩最猛的一款，同时也是华为手表全新系列开局最强的一次，成功拿下首销销量 TOP1，平均每 1.56 秒卖出一台，销量远超预期。IT之家注：华为WATCH Air 采用方形表盘和圆润弧面机身设计，整机厚度压缩至 6.9 毫米，重量约 27 克；首次在华为手表上采用高亮钛合金一体化工艺，配合 TC4 钛合金材质提升机身强度。华为WATCH Air 配备 1.92 英寸 AMOLED 方形显示屏，四边采用 1.4 毫米极窄等宽边框，屏占比达到 86%。",
-      "module": "industry",
+      "title": "派拉蒙遭黑客窃取 5.9TB 数据，员工认为公司信息保护不当对其发起集体诉讼",
+      "summary": "IT之家 12 月 5 日消息，据 Variety 报道，派拉蒙天空之舞（Paramount Skydancee，IT之家注：2025 年 8 月 7 日，全国娱乐、天空之舞传媒和派拉蒙全球合并后成立派拉蒙天空之舞公司）正面临一项拟议集体诉讼。相应诉讼指控该公司未能妥善保护员工个人信息，也没有及时通知数千名现任及前任员工其个人数据遭到泄露。这起诉讼由一名前 CBS 新闻部门 IT 经理向纽约州联邦法院提起，涉及黑客组织 Inception 窃取派拉蒙天空之舞约 5.9 TB 数据一事。诉讼文件指出，Inception 主要通过语音钓鱼（Voice Phishing）发动攻击，即冒充技术支持人员，通过电话诱骗受害者提供敏感信息，该组织此前还与针对 AMD、百事公司等企业的数据勒索事件有关联。原告指控，派拉蒙未能建立足够完善的安全措施和管理体系，",
+      "module": "tech",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/126.htm",
-      "importance": "low",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "聚焦 AI 与机器人等领域：我国新增 16 个国家先进制造业集群，上海、深广韶 AI 集群在列",
-      "summary": "IT之家 12 月 4 日消息，工业和信息化部今日公布 2026 年国家先进制造业集群名单，上海人工智能集群、深广韶人工智能集群、杭甬人工智能集群等 16 个集群位列其中。此次公布的名单覆盖多个前沿与关键制造领域。其中，人工智能领域包含上海、深广韶（IT之家注：即深圳、广州、韶关）、杭甬集群；机器人领域包含杭甬绍台、宁苏常锡、深莞佛集群。智能网联新能源汽车领域包含芜合安宣、成渝地区集群；低空装备领域包含广深珠、浙东北、景南九集群。此外还包含新型显示、关键金属材料和稀有金属新材料等集群。工业和信息化部明确，省级工业和信息化主管部门要将国家级集群培育提升作为推动制造业高质量发展的重要任务，加强规划统筹和政策支持。国家级集群需切实组织实施好培育提升行动方案，在强化协同创新、提升先进制造能力、培育优质企业、优化产业生态、完善治理体系等方面细化举措并深入推进。",
-      "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/122.htm",
-      "importance": "low",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "魅族 Flyme AI 助手新增工作模式，接入千问办公、腾讯 WorkBuddy 及百度搭子",
-      "summary": "IT之家 12 月 4 日消息，魅族今日宣布 Flyme AI 助手全新升级，新增工作模式，接入千问办公、WorkBuddy 及百度搭子三大 AI 智能体，共同打造开放协同的系统级移动 AI 办公入口。IT之家附 AI 助手版本 v13.2.0 更新日志：新增工作模式，支持将对话智能体切换为千问办公、WorkBuddy 及百度搭子，畅享移动办公新体验。新增录音转写功能，识别多角色声音，快速完成多人语音转文本和谈话内容摘要。新增支持以网页形式分享对话内容，更直观的查看与 AI 助手的对话过程与产物效果。完善多项手机状态控制能力，如关机 / 重启、调节屏幕亮度、设备音量等。完善通知播报功能，可指定蓝牙设备播报通知内容。完善车钥匙控制能力说明，适配车型一目了然。更新全局语音气泡 UI 样式。修复多项用户反馈问题，提升产品稳定性。Flyme 12.",
-      "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/120.htm",
-      "importance": "low",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "云、算力、Token 等新兴业务快速演进，工信部规范互联网数据中心业务计费管理工作",
-      "summary": "IT之家 12 月 4 日消息，今日，工业和信息化部印发《关于规范互联网数据中心业务计费管理工作的通知》，官方就相关内容解读进行解读。据介绍，互联网数据中心业务（IT之家注：以下简称 IDC 业务）是支撑数字经济发展、赋能人工智能创新应用的重要底座。随着云、算力、Token 等新兴业务快速演进，计费模式日趋多元复杂，计费管理的规范化水平直接关系广大用户切身利益及行业生态健康有序发展。《通知》主要有六方面内容：一是建立健全计费管理制度。围绕提升 IDC 业务计费系统计费性能，构建形成系统完备、责任清晰、运转有序的企业内部制度闭环。二是强化计费标准规范引领。协调推进 IDC 业务计费技术研究和标准制修订工作，探索确定科学统一的 IDC 业务标准计费单位，落实已有计费标准的系统应用。三是提升关键业务计费准确性。确保云主机服务实例运行时长、公网流量，云存储服务存储容量、读写请求次数，",
-      "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/075.htm",
-      "importance": "low",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "比尔 · 盖茨致信美国国会，呼吁将 AI 列为最高优先事项",
-      "summary": "IT之家 12 月 4 日消息，据美国 Politico 今天（4 日）下午报道，微软联合创始人比尔 · 盖茨呼吁美国国会采取行动应对人工智能，并向现任及即将履职的议员提出，AI 应当成为“最高优先事项”。IT之家从报道中获悉，在明年 1 月新一届国会召开前，盖茨向国会议员发信警告称，若不及时应对 AI 带来的风险，后果可能十分严重，甚至具有灾难性。盖茨在信中写道：“我们希望最大限度地发挥 AI 的优势，同时防止问题发生。遗憾的是，风险已经开始显现，未来几年可能造成重大危害…… 事关重大。”盖茨列出了几项他认为议员们在履职最初 100 天内就应着手解决的 AI 议题。他建议在行政部门设立一个机构，负责指导和协调 AI 政策，以改变当前多个政府机构分别管理 AI 不同领域、监管体系复杂零散的局面。盖茨还敦促议员们将 AI 用于提高自身工作效率，帮助民众获取议员为选民提供的服务，",
-      "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/068.htm",
-      "importance": "low",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "5899 元起联想 ThinkBook 14/16 AI 笔记本开售，Wildcat Lake 处理器",
-      "summary": "IT之家 12 月 4 日消息，联想 ThinkBook 14/16 AI 办公本今日开售，提供多个配置可选，IT之家汇总如下：联想 ThinkBook 14 AI酷睿 3 304、16G、512G、FHD 屏幕：5899 元，京东 PLUS 立减 110 元酷睿 5 320、16G、512G、2.5K 120Hz 屏幕：6499 元，PLUS 立减 129 元酷睿 7 350、16G、1T、2.5K 120Hz 屏幕：7999 元，PLUS 立减 159 元联想 ThinkBook 16 AI酷睿 5 320、16G、512G、2.5K 120Hz 屏幕：6999 元，PLUS 立减 139 元酷睿 7 350、16G、1T、2.5K 120Hz 屏幕：7999 元，",
-      "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/037/037.htm",
+      "url": "https://www.ithome.com/1/037/321.htm",
       "importance": "low",
       "date": "2026-12-04"
     },
@@ -571,6 +615,17 @@
       "region": "cn",
       "source": "量子位",
       "url": "https://www.qbitai.com/2026/12/514914.html",
+      "importance": "low",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "The Download: Air-breathing satellites and AI&#8217;s drug industry takeover",
+      "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s",
+      "module": "tech",
+      "region": "global",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
       "importance": "low",
       "date": "2026-12-04"
     },
@@ -774,6 +829,28 @@
     },
     {
       "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "module": "tech",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "importance": "low",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "module": "tech",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "importance": "low",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
       "module": "industry",
@@ -961,23 +1038,23 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Dots for ChatGPT Plus",
-      "summary": "Your always-on AI agent now available on ChatGPT Plus Discussion | Link",
-      "module": "community",
-      "region": "global",
-      "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/dots-by-openai",
-      "importance": "low",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
       "title": "Daymoon",
       "summary": "Can ChatGPT read your docs? Find out and fix what it can't Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
       "url": "https://www.producthunt.com/products/daymoon",
+      "importance": "low",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Chrupio",
+      "summary": "Records Slack huddles, knows voices, runs on Claude Code Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/chrupio",
       "importance": "low",
       "date": "2026-12-03"
     },
@@ -1015,57 +1092,13 @@
       "date": "2026-12-02"
     },
     {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "module": "tech",
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "NotchOne",
+      "summary": "Claude Code and Codex, living in your notch Discussion | Link",
+      "module": "community",
       "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "importance": "low",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "module": "industry",
-      "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "importance": "low",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "module": "industry",
-      "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "importance": "low",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-      "module": "industry",
-      "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "importance": "low",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "Ambani&#8217;s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "module": "industry",
-      "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/notchone",
       "importance": "low",
       "date": "2026-12-02"
     },
@@ -1082,14 +1115,14 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "NotchOne",
-      "summary": "Claude Code and Codex, living in your notch Discussion | Link",
+      "title": "Zeniscan",
+      "summary": "Accessibility risk scan & AI agent readiness, in 5 minutes Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/notchone",
+      "url": "https://www.producthunt.com/products/zeniscan",
       "importance": "low",
-      "date": "2026-12-02"
+      "date": "2026-11-27"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
@@ -1104,12 +1137,12 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Zeniscan",
-      "summary": "Accessibility risk scan & AI agent readiness, in 5 minutes Discussion | Link",
+      "title": "finerd split",
+      "summary": "An AI agent for splitting expenses in your group chat Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/zeniscan",
+      "url": "https://www.producthunt.com/products/finerd-split",
       "importance": "low",
       "date": "2026-11-27"
     },
