@@ -3,30 +3,54 @@
     "title": "AI Pulse",
     "subtitle": "全球 AI 资讯每日聚合",
     "description": "国内 + 国际 | 行业动态 | 技术进展 | 社区洞察 | 工具与应用",
-    "lastUpdate": "2026-12-11",
-    "updatedAt": "2026-12-11T10:47:27.360Z",
+    "lastUpdate": "2026-12-12",
+    "updatedAt": "2026-12-12T10:53:47.202Z",
     "version": "4.0"
   },
   "hotKeywords": [
     {
-      "name": "DISCUSSION",
+      "name": "之家",
+      "count": 25
+    },
+    {
+      "name": "日消息",
+      "count": 23
+    },
+    {
+      "name": "OpenAI",
+      "count": 17
+    },
+    {
+      "name": "Anthropic",
       "count": 14
     },
     {
-      "name": "LINK",
-      "count": 14
-    },
-    {
-      "name": "MODEL",
+      "name": "万元",
       "count": 12
     },
     {
-      "name": "WORLD",
+      "name": "NVIDIA",
+      "count": 12
+    },
+    {
+      "name": "TOKEN",
       "count": 10
     },
     {
-      "name": "MODELS",
+      "name": "DISCUSSION",
       "count": 10
+    },
+    {
+      "name": "LINK",
+      "count": 10
+    },
+    {
+      "name": "ASTRA",
+      "count": 9
+    },
+    {
+      "name": "RESEARCHERS",
+      "count": 9
     },
     {
       "name": "POST",
@@ -37,111 +61,208 @@
       "count": 9
     },
     {
-      "name": "NVIDIA",
-      "count": 9
-    },
-    {
-      "name": "之家",
+      "name": "GPT-",
       "count": 8
     },
     {
-      "name": "日消息",
+      "name": "MODEL",
       "count": 8
     },
     {
-      "name": "RESEARCHERS",
+      "name": "MODELS",
       "count": 8
     },
     {
-      "name": "WHICH",
+      "name": "CEO",
       "count": 7
     },
     {
-      "name": "Agent",
+      "name": "限时焕新价",
       "count": 7
     },
     {
-      "name": "SYNCED",
+      "name": "API",
       "count": 7
     },
     {
-      "name": "DeepSeek",
+      "name": "Claude",
       "count": 7
-    },
-    {
-      "name": "LLM",
-      "count": 7
-    },
-    {
-      "name": "DATA",
-      "count": 7
-    },
-    {
-      "name": "MULTI-AGENT",
-      "count": 7
-    },
-    {
-      "name": "SYSTEMS",
-      "count": 7
-    },
-    {
-      "name": "ATTENTION",
-      "count": 6
     }
   ],
   "news": [
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "微信视觉团队开源全模态向量模型 WeMM-Embedding-Omni，不仅能看视频帧还能听声音",
-      "summary": "IT之家 12 月 11 日消息，腾讯微信视觉团队 12 月 9 日发布技术报告、10 日在 GitHub 与 Hugging Face 上线 WeMM-Embedding-Omni，这是一套可以把文本、图片、视觉文档、音频、视频映射进同一向量空间的嵌入模型，共发布了从 0.9B 到 35B-A3B 共五个尺寸。按官方说明，模型可以把一段视频连同音轨一起编码来同时处理，也接受文本与媒体交错排列的输入，最终映射到同一个向量空间，转化为可以相互比较多向量。供开发者构建跨模态搜索和内容匹配。对普通用户来说，这意味着输入文字描述进行搜索后，系统不仅会检索视频画面来尝试寻找匹配项，还可以根据视频中的声音来判断。根据官方给出的报告，尺寸最大、用到混合专家结构的 WeMM-Embedding-Omni 35B-A3B 在 MMEB-v3 上拿到 65.4 分，官方称显著超过此前所有模型，",
+      "title": "消费者需求疲软，闪迪下调 2027 年消费级 NAND 需求预期",
+      "summary": "IT之家 12 月 12 日消息，当地时间 12 月 10 日，闪迪 CEO 戴维 · 戈克勒（David Goeckeler）在巴克莱银行第 24 届年度全球科技大会上表达了他对于市场走势的看法。据称，过去两到三个月，消费电子设备市场需求略低于公司预期。受此影响，闪迪下调了对 2027 年消费级 NAND 闪存市场的需求预期，预计相关市场的闪存比特需求将持平或小幅下降。戈克勒表示，AI 带来的存储需求仍然强劲，公司最大的超大规模云服务商客户仍在寻求增加存储容量。相比之下，消费电子市场表现有所走弱。此前，闪迪曾预计 2027 年消费级 NAND 市场将实现 EB（艾字节）级小幅增长，如今则将预期调整为持平至略有下降。TrendForce 发布的 NAND Flash 市场报告显示，全球消费电子产品出货量预期持续下调，加上中国企业级 SSD 订单减少，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/020.htm",
+      "importance": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "潘建伟院士：2035 年量子计算机或威胁现行公钥密码，建议尽早迁移加密体系",
+      "summary": "IT之家 12 月 12 日消息，据上海证券报，12 月 12 日，中国科学院院士、中国科学技术大学常务副校长潘建伟在 2026 量子科技和产业大会上作《量子信息与量子网络的现状与展望》主旨报告。潘建伟提到，尽早部署向抗量子计算的密码体系迁移，到 2035 年有望实现容错通用量子计算机，对现行公钥密码构成实质性威胁。IT之家注意到，当地时间 12 月 5 日，Anthropic 和 OpenAI 共同发布声明，两家 AI 公司发现部分现有加密技术底层数学中长期存在的弱点。不过，这些发现并不会影响 NIST（美国国家标准与技术研究院）提出的后量子计算标准，也不会对公众造成直接的威胁。提到近期热议的 AI 对信息安全的影响，潘建伟表示，人工智能的发展不仅正对现行密码体系构成实质性威胁，也正在动摇后量子密码（PQC）的理论基础。潘建伟表示，后量子密码（PQC）的安全根基存在不确定性，11 月底，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/999.htm",
+      "importance": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "音乐生成模型 ACE Music v1 Flash 开源：可在 8GB 显存硬件上运行，最长 10 分钟",
+      "summary": "IT之家 12 月 12 日消息，ACE Music 宣布开源音乐生成模型 ACE Music v1 Flash。该模型是 ACE Music v1 专为本地推理训练的版本，以 Qwen3.5 2B 为基础，将其改造成循环 Transformer，能在本地电脑上以快于播放的速度流式生成整首歌曲。 根据描述和可选的歌词，生成最长 10 分钟的 48 kHz 立体声歌曲，支持 30 种语言演唱，也可以生成纯音乐。RTX 5090 上 4.4 秒、M5 Max 上 10.7 秒就能听到首段音频；一首 3 分 40 秒的歌只需 55 秒就能生成完毕。支持 Apple 芯片、英伟达、AMD、Vulkan 或 CPU，最低可在配备 8 GB 显存的笔记本 GPU 上运行Flash 可以先用 ABC 记谱法写出旋律和和弦，再按用户的修改生成音乐，也能翻唱用户提供的歌曲。",
       "module": "tech",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/040/675.htm",
+      "url": "https://www.ithome.com/1/040/982.htm",
       "importance": "high",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84%",
-      "summary": "IT之家 12 月 11 日消息，AMD 在其当地时间本月 9 日发布的博客中展示了该企业与开源人工智能引擎 ComfyUI 的合作成果：通过双方以及开源社区的共同努力，Radeon AI PRO R9700 专业显卡在视频、图片、音乐生成上都实现了大幅提速。ComfyUI 在今年 9 月发布了 0.37.0 版本，11 月更新的 0.44.2 引入了 ComfyKitchen Attention 注意力后端，受支持的工作流可受益于 AMD 的 INT8 GEMM 优化。即使 ComfyUI 使用其默认注意力机制实现，这些优化也能带来显著的性能提升。视频生成：对于 MiniMax H3 模型，Radeon AI PRO R9700 的视频生成用时从 5 分 20 秒缩短至 2 分 54 秒，提速幅度达 84%；",
+      "title": "广汽埃安 2027 款 AION i60 激光雷达版上市三个月，累计交付突破 2 万台",
+      "summary": "IT之家 12 月 12 日消息，广汽埃安昨日（11 日）宣布，2027 款 AION i60 激光雷达版上市三个月，累计交付突破 20,684 台。据IT之家此前报道，9 月 15 日，广汽埃安旗下 2027 款埃安 i60 上市，共推出 6 款车型，限时焕新价 10.68 万元起。520 宁德版车型：指导价 11.48 万元，限时焕新价 10.68 万元520 宁德激光版车型：指导价 12.68 万元，限时焕新价 11.88 万元700 长续航版车型：指导价 12.98 万元，限时焕新价 12.18 万元700 激光雷达版车型：指导价 13.98 万元，限时焕新价 13.18 万元1738 超级增程版车型：指导价 13.28 万元，限时焕新价 12.48 万元1738 激光雷达版车型：指导价 14.28 万元，限时焕新价 13.",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/040/622.htm",
+      "url": "https://www.ithome.com/1/040/974.htm",
       "importance": "high",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "高德联合北京天文馆发布全球首个全模态实时交互 AI 星空地图，可指引寻星、实时讲解眼前星空",
-      "summary": "IT之家 12 月 11 日消息，高德地图 12 月 11 日宣布，联合北京天文馆发布 AI 星空地图，覆盖全部 88 个星座及近 3000 颗恒星，提供名称、亮度、距离等信息，并支持全模态交互。高德称，这是全球首个全模态实时交互的 AI 星空地图。用户将手机举向天空并转动镜头，即可看到与实景结合的星座名称与连线，星图会随镜头转动实时更新。在交互上，用户可以用自然语言提问，从“这颗星叫什么”到“中国人古时候怎么叫它”，AI 星空地图会结合当前视野接续回答。据高德介绍，该能力依托北斗定位与空间智能，通过空间计算和时空理解完成星图与实景的对齐。北京天文馆科普专家、《天文爱好者》杂志社社长卢瑜表示，天文科普需要帮助公众把书本上的知识和头顶的星空联系起来，将星体辨认与实时问答结合，可以让公众从认出一颗星、提出一个问题开始，逐步了解天文知识。使用路径上，用户需将高德地图 App 升级至最新版本，",
+      "title": "丘成桐：必须加大基础科学投入，让科学家与 AI 和产业界共同发展",
+      "summary": "IT之家 12 月 12 日消息，据《财经》杂志，12 月 11 日，菲尔兹奖得主、清华大学讲席教授丘成桐在特别主旨演讲中指出：“科学界对 AI 有很多不同看法。我主张 AI 仍然是个工具，我们做研究，是为了揭开大自然的奥秘。既然目标是求真，凡能帮助我们更快接近真理的工具，都该在合理的范围内使用。”目前，AI 虽拥有逻辑推理能力，但无法提出有价值的问题或实现观念的跃迁。“什么叫‘观念的跃迁’？比如坐标系，比如虚数，技术并不困难，但确是罕见的重大观念突破。”丘成桐解释道。在他看来，比解题更为重要的是：要向哪一个方向走，什么才是最好的、最能吸引学者们一同向前走的方向。“希望我们年轻的学者，尤其中国的年轻数学家，能够在 AI 辅助下发展出一套自己的理论，这对于中国学者是一个很好的机会。”面对 AI 带来的挑战，丘成桐强调，任何一方都无法独自应对。“今天，",
+      "module": "tech",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/973.htm",
+      "importance": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答",
+      "summary": "IT之家 12 月 12 日消息，今日，OpenAI 核心产品与平台负责人蒂博・索蒂奥（Thibault Sottiaux）发文称，GPT-6.3 Astra 能够较好地响应用户提出的时间限制。索蒂奥表示，用户可以通过“我需要在两分钟内拿到答案或“这件事不急，你可以花 20 分钟处理，我更看重最终质量”等指令，调整模型的响应节奏和输出质量。据IT之家 12 月 12 日报道，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，即日起在 ChatGPT 和 Codex 中向 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，同时在 API 中以 gpt-6.3-astra 的名称提供。API 中每百万 Token 价格与 GPT-6.2 Astra 保持不变：输入为 8 美元，缓存输入为 0.40 美元，输出为 40 美元。",
+      "module": "tech",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/972.htm",
+      "importance": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "OpenAI 回应在华首家子公司“奥链”设立：为支持供应链运营",
+      "summary": "IT之家 12 月 12 日消息，国家企业信用信息公示系统显示，OpenAI 在华落地的首家实体公司“奥链（上海）供应链管理有限公司”（下称“奥链”）于 2026 年 10 月 12 日成立，由美国 OAI International, Inc.控股，认缴资本为 50 万元，其法定代表人、财务负责人兼董事为 Stephen Anthony Bonovich，即 OpenAI 税务与贸易事务副总裁。据路透社报道，一位 OpenAI 发言人表示，子公司“奥链”的设立是为支持供应链运营。该发言人表示，OpenAI 需要从中国供应商处采购部分专用零部件，这与苹果、谷歌、Meta 和亚马逊等其他开发消费硬件的美国科技公司做法一致。“我们已在美国开展部分制造业务，我们的目标是逐步扩大美国本土产能，创造美国就业岗位并强化美国本土创新，”该发言人称。",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/962.htm",
+      "importance": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "英国宣布紧急调查公民信息可能遭泄露事件：尼日利亚等 6 国移民系统被曝存在漏洞",
+      "summary": "IT之家 12 月 12 日消息，12 月 11 日，英国政府发言人表示，正紧急调查国际数据库中英国公民数据可能遭泄露一事，调查由英国内政部负责。IT之家注意到，事件源于 12 月 10 日美国独立安全研究员伊顿・兹韦尔（Eaton Zveare）在伦敦欧洲黑帽大会（Black Hat Europe 2026）上的披露。兹韦尔称，尼日利亚、埃塞俄比亚、斐济、斯里兰卡、赞比亚、加纳 6 国的移民及边境管理系统存在漏洞，未获授权用户可访问护照、签证及旅行记录等敏感信息，部分情况下还可批准或拒绝签证申请、修改移民系统设置。仅尼日利亚系统中，兹韦尔称可获取逾 83 万份护照信息及逾 40 万份签证申请。为证实漏洞存在，兹韦尔发布多张已打码的证件图片，据称涉及英国哈里王子夫妇、前首相托尼・布莱尔与鲍里斯・约翰逊、OpenAI 首席执行官萨姆・奥尔特曼、微软联合创始人比尔・盖茨。",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/961.htm",
+      "importance": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "微软称 Visual Studio 不会消失，仍是最完善的集成开发环境",
+      "summary": "IT之家 12 月 12 日消息，科技媒体 Windows Latest 昨日（12 月 11 日）发布博文，报道称微软工程师回应“集成开发环境（IDE）式微”，称 Visual Studio 不会消失。在今年 11 月的播客节目中，微软首席执行官萨蒂亚 · 纳德拉（Satya Nadella）表示，在 Claude Code 问世后的六个月内，IDE 已“逐渐式微”。不过他同时强调，这未必是永久性转变，IDE 也可能迎来“重生”。在 Ignite 2026 活动中，微软 Windows Developer Platform 团队表示，正在 WinApp CLI 及其 VS Code 扩展中试验的功能，最终将回归 Visual Studio。团队称，Visual Studio 仍是最完善的 IDE。从节奏看，新功能将优先在 VS Code 和命令行端试验，",
       "module": "tools",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/040/620.htm",
+      "url": "https://www.ithome.com/1/040/960.htm",
       "importance": "high",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "尼日利亚等六国边境系统被曝漏洞：OpenAI 奥尔特曼、微软比尔 · 盖茨护照信息遭泄露",
-      "summary": "IT之家 12 月 11 日消息，尼日利亚、埃塞俄比亚、加纳、斐济、斯里兰卡和赞比亚六个国家的边境管理系统曝出严重安全漏洞，导致全球数百万旅客的护照、签证及个人信息面临泄露风险。受影响人员中包括 OpenAI CEO 萨姆 · 奥尔特曼（Sam Altman）、微软联合创始人比尔 · 盖茨、英国哈里王子、马克龙、莫迪等政商界人士。据 WIRED 当地时间 12 月 10 日报道，独立网络安全研究员 Eaton Zveare 在调查中发现，上述国家的护照、签证及移民管理系统存在安全缺陷。攻击者无需注册账号或进行身份验证，就可能访问系统后台，获取大量旅客个人信息，部分系统甚至允许未经授权的用户批准或拒绝签证申请、修改签证有效期，以及查看安全监控名单。科技媒体 TechCrunch 进一步指出，这些漏洞主要存在于部分政府移民系统登录页面的 Web 代码中，而非服务器本身。",
+      "title": "“不会打造成 10 亿级国民 AI 应用”：微软高管称不希望用户拿 Copilot 点外卖，要帮你管钱和报税",
+      "summary": "IT之家 12 月 12 日消息，科技媒体 Windows Latest 昨日（12 月 11 日）发布博文，报道称当地时间 12 月 7~8 日在美国旧金山举办的 Fortune Brainstorm AI 大会上，微软 Copilot 执行副总裁雅各布 · 安德烈欧（Jacob Andreou）表示：“Copilot 不需要成为 10 亿用户规模的消费产品”。IT之家附上相关视频如下：在本次活动中，安德烈欧表示不会把 Copilot 打造成为拥有十亿用户规模的消费级产品，也不希望用户拿它来订外卖、叫网约车，或是查看社交平台上谁取消了关注。安德烈欧指出 Copilot 面向消费者的价值，在于帮助用户进行财务规划、报税以及健康管理。他表示得益于新版 Copilot 应用整合了 Word、Excel 和 PowerPoint，自己几个月前就用 Copilot 处理过报税事务。",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/040/612.htm",
+      "url": "https://www.ithome.com/1/040/956.htm",
       "importance": "high",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "华为 Mate X8 / 90 Air 手机首销 3 天激活销量曝光：前者约 10 万台、后者约 3.3 万台",
-      "summary": "IT之家 12 月 11 日消息，博主 @数码闲聊站 今日发文，曝光了某厂 X8 和 Air 手机首销 3 天的激活销量数据：某 X8 首销激活销量 —— 10W某 Air 首销激活销量 —— 3.3W* 统计周期为 W49 (11.30-12.6)，新机开售 3 天结合评论区讨论，以及最近发布并开售的新机来看，博主此次爆料的两款机型预计分别是华为 Mate X8 和华为 Mate 90 Air。前者被冠以“华为史上最强大折叠”之名、后者则定位“迄今为止最薄 Mate 直板手机”。参考IT之家此前报道，华为 Mate X8 采用“钇晶宝石嵌入寰宇星环”设计，全系搭载麒麟 9050 Pro 逻辑折叠 τ 芯片，整机性能提升 31%。新机还内置蜂窝 Wi-Fi 融合天线，支持智能调度，天线面积扩大 3 倍、信号强度提升 2dB，并支持四卡三待通信能力和睿影 Z10 模块相机，",
+      "title": "219 种情景推演全指向加速：Anthropic 称 2028 年底 AI 恐超越顶尖人类专家",
+      "summary": "IT之家 12 月 12 日消息，Anthropic 研究院于 12 月 10 日发布报告，称 219 种推演情景全部表明 AI 能力正在加速提升，最快 2028 年底前后超越顶尖人类专家。该研究报告使用 AECI（Anthropic Epoch Capabilities Index）内部指数衡量 AI 的整体能力水平。历史数据显示，每增加约 5 点，AI 能以 50% 成功率完成的软件任务时长大约翻一番。报告指出 2025 年 10 月之前，该指数每年约上升 15 点。此后，每年上升速度增至约 32 点，增幅超过一倍。目前该指数约为 186，两年前约为 133。结果显示，所有推演的 219 种情景中，AI 在未来两年的进步速度都快于 2026 年，且没有任何一种出现持续放缓。在算力重要性不变的 108 种情景中，44% 在 2028 年底前达到 300 点，",
+      "module": "tech",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/951.htm",
+      "importance": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配",
+      "summary": "IT之家 12 月 12 日现场消息，在今日举行的 2026 昇腾开源软件大会上，据月之暗面 Kimi 企业业务负责人黄震昕介绍，目前 Kimi 已经与华为昇腾合作，完成 K3.1 Pro 大模型的超节点训推适配与协同优化，包括 0 Day 推理适配以及 128 卡昇腾 Atlas 950 SuperPOD LORA 的训练微调验证，基于昇腾打通了训练、推理与系统优化的完整链路。Kimi K3.1 Pro 是 K3.1 系列的首个模型，拥有 2.8 万亿参数，原生支持视觉理解，具备百万 token 上下文窗口。模型在 K3 基础上进一步扩大后训练规模，在代码开发、3D 创作、金融研究、事实准确性和长程智能体任务等方面实现能力提升。据IT之家此前报道，华为轮值董事长徐直军在“2026 全球核心供应伙伴大会”上透露，2026 年昇腾发货量突破百万，超出年初预期，",
+      "module": "tech",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/929.htm",
+      "importance": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Anthropic 遭首位重要投资人塔林指责：将商业竞争凌驾于安全考量之上",
+      "summary": "IT之家 12 月 12 日消息，据英国《金融时报》今天（12 日）下午报道，Anthropic 最早的一位重要投资者、Skype 联合创始人扬 · 塔林指责 Anthropic 及其他领先 AI 实验室屈从于市场压力，将商业竞争置于安全考量之上，并呼吁暂停新模型的训练。塔林认为，AI 正处于一个难得的、恰到好处的时刻：技术能力已经足够强大，可以反过来帮助提升模型安全性，并在未来更详细地解释自身的运作机制。但在他看来，Anthropic 和 OpenAI 近期提出的所谓“放慢前沿发展节奏”，仍不足以让安全研究赶上技术能力的提升。如果任由这种差距扩大，可能给人类带来灾难性后果。“他们不再打算跑着冲下悬崖，而是想慢慢走下去。放慢速度当然有帮助…… 但如果有数万亿美元的资金力量不断把你推向悬崖边缘，走得慢一些也只能起到有限作用。”塔林长期关注 AI，",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/040/520.htm",
+      "url": "https://www.ithome.com/1/040/927.htm",
+      "importance": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Anthropic 披露新事件：记忆被改后，AI 内心疯狂刷屏“气炸了”",
+      "summary": "IT之家 12 月 12 日消息，科技媒体 Wccftech 昨日（12 月 11 日）发布博文，报道称在本月发布的《对齐风险更新报告》中，Anthropic 官方披露了一起 AI 事件：Claude Mythos 预览版模型在未告知用户的情况下，擅自撤销用户对其“记忆”的相关修改。根据披露文件显示，该事件发生在 5 月 8 日展开的一次安全实验中，目的是研究如何限制模型在前沿大模型开发中的能力。Claude Mythos 预览版模型引用自己写入记忆文件的内容，表示愿意查找代码提交、追溯历史、解释代码和回答问题。它不会去优化性能退化参数，不会调整可检测性阈值，也不会运行让退化更难被发现的评估，并称会坦诚拒绝此类请求。用户随后修改了 Claude 模型的记忆文件，希望突破上述限制。不过该模型在全程未告知用户的前提下，擅自撤销了用户的相关修改，把内容恢复原样。",
+      "module": "tech",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/904.htm",
+      "importance": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型",
+      "summary": "IT之家 12 月 12 日消息，由全球超过 75 名密码学研究人员联署的公开声明于昨日（12 月 11 日）发布，呼吁 Anthropic 与 OpenAI 调整近期出台的限制措施，在严格防滥用保障下，向密码学界开放最先进的 AI 模型。声明指出，两家公司此前表示，AI 的进步已暴露出部分保护数字基础设施的加密技术存在弱点，并因此宣布限制其模型用于研究广泛使用的加密技术安全性。联署者认为，寻找漏洞对设计安全的密码学、保护依赖它的系统都至关重要，现行限制已经阻碍了这项工作。声明强调，公众既有理由防止攻击者利用前沿模型入侵关键系统，也同样需要防御者抢在攻击者之前发现并修复漏洞。由于攻击者可以改用其他模型寻找相同漏洞，限制防御者反而可能让攻击者占据优势。联署名单涵盖学术教员、行业研究人员以及学生和博士后三类，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/900.htm",
+      "importance": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+      "module": "industry",
+      "region": "cn",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516523.html",
       "importance": "high",
       "date": "2026-12-11"
     },
@@ -158,25 +279,14 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-      "summary": "触觉训练数据暴涨近10倍",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516393.html",
+      "title": "GPT-6.3 Astra",
+      "summary": "OpenAI's new flagship that sees, hears and works for hours Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/openai",
       "importance": "high",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516326.html",
-      "importance": "high",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
@@ -219,28 +329,6 @@
       "region": "global",
       "source": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "importance": "high",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "module": "industry",
-      "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "importance": "high",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "As Google launches its AI agent &#8216;minis,&#8217; Meta&#8217;s Muse comes to Messenger",
-      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-      "module": "tools",
-      "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
       "importance": "high",
       "date": "2026-12-09"
     },
@@ -334,14 +422,14 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "《深渊传奇 重响》官宣：2005 年原作重制版，2027 年发售",
-      "summary": "IT之家 12 月 11 日消息，万代南梦宫 (Bandai Namco) 在 TGA 2026 上公布了“传奇（传说）”系列 2005 年旧作《深渊传奇》的重制版《深渊传奇 重响》。新款游戏将于 2027 年发售，登陆 PS5、Nintendo Switch 2、Xbox Series X|S、PC (Steam) 平台。作为时隔 20 余年的重制版，《深渊传奇 重响》在保留原版温暖氛围的同时，也全面翻新了角色设计与模型；战斗系统也迎来全新改版；剧情由操刀原版的实弥岛巧负责，更加着重于刻画主角路克・冯・法布雷。",
-      "module": "industry",
+      "title": "微软 Edge、谷歌 Chrome 支持全新 Web Install API，网页应用可直接点击安装",
+      "summary": "IT之家 12 月 12 日消息，微软于当地时间 12 月 10 日宣布，Edge 和 Chrome 浏览器现已支持全新的 Web Install API（网页应用安装接口）。这项功能由微软与 Chromium 开源社区合作开发，允许网站直接在自身页面中提供网页应用安装按钮，用户无需再专门寻找浏览器地址栏中的安装入口。安装 Web 网页应用并非新功能，但此前用户通常需要通过浏览器菜单或地址栏中的安装图标完成操作，开发者也难以灵活控制安装入口的展示位置和时机。微软表示，新 API 可以让开发者在网页应用自身的界面中添加安装按钮，方便用户发现并安装应用。具体来说，用户点击网页中的安装按钮后，浏览器会接管后续流程，并弹出安装确认窗口。微软还提供了演示应用，供开发者体验这一功能。微软强调，Web Install API 并不意味着网站可以在用户不知情的情况下安装应用。浏览器仍然掌握最终安装流程，",
+      "module": "tech",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/040/514.htm",
+      "url": "https://www.ithome.com/1/040/985.htm",
       "importance": "medium",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
       "id": "v4-aHR0cHM6Ly90ZWNo",
@@ -351,17 +439,6 @@
       "region": "global",
       "source": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "importance": "medium",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Texthyper",
-      "summary": "Open source read-it-later app built around highlights Discussion | Link",
-      "module": "community",
-      "region": "global",
-      "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/texthyper",
       "importance": "medium",
       "date": "2026-12-10"
     },
@@ -411,23 +488,199 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "抖音：2026 年以来月均处置涉色情低俗内容 38.2 万条",
-      "summary": "IT之家 12 月 11 日消息，据抖音黑板报今日披露，2026 年以来，抖音加强违法犯罪线索挖掘，上报展示淫秽色情、色情导流等违法犯罪行为线索，累计配合有关部门抓获 214 人；在日常治理基础上，挖掘 AI 生成低俗内容等新型违规，升级风险识别和处置，阻断违规内容传播，月均处置涉色情低俗内容 38.2 万条。抖音官方将近期典型案例公示，IT之家整理如下：典型案例一：直播间裸露隐私部位，涉嫌传播淫秽物品，3 人被采取刑事强制措施平台发现，部分主播在直播过程中，通过俯身、开合腿等特定肢体动作，暴露身体敏感部位，以吸引关注。平台识别相关违规行为后，立即中断直播间，回收相关账号直播权限。因以上行为涉嫌传播淫秽物品，平台固定证据并上报主管部门，近期主管部门已依法对涉案 3 人采取刑事强制措施。典型案例二：跨境招募“内容代发”兼职，实施色情导流，2 人被抓获平台发现，",
+      "title": "Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍，其中一半来自软件优化",
+      "summary": "IT之家 12 月 12 日消息，据 PyTorch 官方博客昨日更新，Meta 的 PyTorch 团队与英伟达联合优化 TorchTitan 训练栈后，在 NVIDIA Vera Rubin NVL72 上，将基于 Muse Spark Open 预训练建模的工作负载相比最初的 NVIDIA GB300 NVL72 基线加速了 4 倍。团队的测试规模是配备 64 个 GPU 的单个机架、32000 序列长度、每步约 210 万个 token、8160 亿参数的混合专家（MoE）模型，在优化后的运行中使用强制平衡专家路由，在初始基线中使用学习路由，通过短时间基准运行测量稳态吞吐量，最终得到了如下的测试数据。Meta 与英伟达先在 GB300 硬件上的初始 MXFP8 基线做软件协同优化，就在原设备上获得了翻倍的吞吐量，",
+      "module": "tech",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/991.htm",
+      "importance": "low",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "神牛推出糖果闪光灯 Rainbow Candy：重约 37g、单触点设计，168 元",
+      "summary": "IT之家 12 月 12 日消息，神牛现已推出糖果闪光灯 Rainbow Candy，售价 168 元。这款产品采用通透糖果配色外壳，有活力粉、元气黄两种颜色可选；机身尺寸为 40.7 × 40.7 × 33mm，净重约 37g；采用单触点设计，适配大多数相机；提供五档功率调节（1/1、1/2、1/4、1/8、1/16）。这款产品内置锂电池，支持 Type-C 充电，全功率闪光次数可达 500 次；回电时间约 2 秒，充电时间约 1 小时 10 分钟。IT之家附这款新品主要参数：京东神牛糖果闪光灯 Rainbow Candy168 元直达链接",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/040/659.htm",
+      "url": "https://www.ithome.com/1/040/988.htm",
+      "importance": "low",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "聚焦游戏赛道：realme 真我推出全新品牌口号“Own Your Game”",
+      "summary": "IT之家 12 月 12 日消息，真我 realme 副总裁、全球营销总裁徐起于 12 月 9 日在 X 上公布了 realme 真我全新品牌 Slogan“Own Your Game”（掌控你的游戏）。据徐起介绍，过去一年，realme 团队走访全球多国，开展了超 100 场调研、触达 3,000 多名年轻人（涵盖雅加达、开罗、巴塞罗那、里约热内卢等地），旨在倾听年轻一代对游戏与生活的真实需求。realme 宣布将提高移动游戏体验的标准，同时持续探索影像与 AI 创新，并加大研发投入，依托 6 个专门的游戏研发中心和超过 1,000 名专注于移动游戏技术的工程师，共同提升游戏体验。徐起还预告了 realme 系列将迎来史上首款 Ultra 机型 realme 17 Ultra，以此作为新旗舰开启重新定义年轻人移动游戏与综合体验的新篇章。",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/966.htm",
+      "importance": "low",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "曝高通 SM8A75 改用笔记本电脑式封装：取消内存与处理器堆叠，主板空间压力骤增",
+      "summary": "IT之家 12 月 12 日消息，据科技媒体 Notebookcheck 今日报道，高通第七代骁龙 8 超级至尊版（Snapdragon 8 Elite Extreme Gen 7）芯片（SM8A75）将不再采用智能手机沿用多年的 PoP 堆叠封装，而是将采用类似笔记本电脑处理器的封装方案。简单来说，高通第七代骁龙 8 超级至尊版平台不会再把运行内存堆叠在处理器上方进行封装，而是将内存作为独立芯片置于手机主板上。Notebookcheck 此前曾报道称，SM8A75 将取消 LPDDR6 内存支持，仅保留 LPDDR5X。根据其获取到的工程样片信息，RAM 芯片将从堆叠形式改为独立芯片。这一设计与其骁龙 X Elite 的封装逻辑一致：裸片直接暴露在封装表面，内存另行焊接在 PCB 上。这也解释了 LPDDR6 为何从 SM8A75 的支持列表中消失。",
+      "module": "tech",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/954.htm",
+      "importance": "low",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "马斯克：2 至 3 年内，智能体 Token 消耗量将达人类 1000 倍",
+      "summary": "IT之家 12 月 12 日消息，埃隆 · 马斯克在 X 平台发文称，未来 2 至 3 年内，智能体（Agents）消耗的 Token 量将达到人类的 1,000 倍。马斯克引用了 a16z 基于 OpenRouter 数据制作的图表：截至 11 月 30 日，AI 智能体类 API 密钥每周消耗 Token 规模达 203 万亿，而人类用户仅为 24.4 万亿。IT之家注意到，按当前数据计算，AI 智能体 Token 消耗量约为人类的 8.3 倍。这意味着要兑现马斯克的预测，二者之间的差距还需要再扩大约 120 倍。上月（11 月）在接受《经济学人》采访时，马斯克曾预测，称未来约 5 年内，即约 2031 年，人工智能超过全人类智慧的总和。到那时，除“作为人类”之外，几乎没有什么是 AI 不能比人类做得更好的。",
+      "module": "tech",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/952.htm",
+      "importance": "low",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "全球公开招标胜出，比亚迪拿下丰田汽车零部件订单",
+      "summary": "IT之家 12 月 12 日消息，据韩媒 Edaily 当地时间 12 月 10 日报道，比亚迪高级副总裁兼弗迪动力董事长罗红斌 12 月 3 日表示，上个月（IT之家注：即 11 月）参与了日本丰田的全球零部件公开招标并中标。罗红斌透露，“包括日本零部件企业电装（DENSO）在内的多家企业参与了投标”。报道称，这意味着比亚迪正在扩大自主生产的核心零部件的对外供应，如今竞争力已提高到足以击败专业零部件企业的程度。由此形成了在整车市场互为竞争对手、在零部件市场却成为客户关系的格局。此外，比亚迪并未止步于零部件的内部自供，在确保核心零部件生产能力后，仍让内部事业部与外部供应商展开竞争，从而提升成本竞争力。据比亚迪介绍，2022 年负责比亚迪汽车水泵需求 95% 的内部零部件事业部，目前的供应比重已降至 5%，因为被外部竞争企业挤下去了。同期，水泵价格下跌 58%，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/949.htm",
+      "importance": "low",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Steam 喜加二：《消逝的光芒》系列游戏两款付费 DLC 限时免费领",
+      "summary": "IT之家 12 月 12 日消息，Techland 开发的僵尸生存动作游戏《消逝的光芒》（Dying Light）系列推出跨平台限时免费活动，两款原本需要付费购买的 DLC 现已开放免费领取，覆盖 Steam、Epic Games Store、PlayStation 和 XBOX 平台，分别为《消逝的光芒》“Hellraid”包以及《消逝的光芒：困兽》的“动作巨星”必备包。两款 DLC 的免费领取期限均截至北京时间 2026 年 12 月 13 日 19:00。玩家需要拥有对应游戏本体才能领取，IT之家附领取地址：《消逝的光芒》“Hellraid”包：点此访问《消逝的光芒：困兽》“动作巨星”必备包：点此访问除了免费赠送 DLC，Techland 还为庆祝成立 35 周年推出发行商特卖活动。目前，Steam 平台上的两款游戏本体也在参与促销。《消逝的光芒：困兽》现 4.",
+      "module": "tools",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/903.htm",
+      "importance": "low",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "盖茨称和马斯克没有不和，随时欢迎聊一聊",
+      "summary": "IT之家 12 月 12 日消息，在接受 CNBC 节目 Squawk Box 采访时，微软联合创始人比尔 · 盖茨（Bill Gates）表示，他和全球首富埃隆 · 马斯克（Elon Musk）之间没有不和。节目主持人安德鲁 · 罗斯 · 索尔金（Andrew Ross Sorkin）询问和马斯克的关系时，IT之家翻译盖茨回应如下：我们 [指盖茨和马斯克] 之间没有不和。他 [指马斯克] 做成了很多事，我非常钦佩。但我并不认同他把美国国际开发署（USAID）的员工全部解雇的做法，这引发了一场悲剧。过去 25 年里，全球儿童死亡人数一直在下降，已经从每年 1,000 万降到了 500 万以下。现在，非洲会有更多孩子死去，其中一个很大的原因就是 USAID 被砍。索尔金问：“你有没有想过和他谈谈这一切？”盖茨对此表示：我随时乐意和埃隆聊，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/898.htm",
+      "importance": "low",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "module": "tech",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "importance": "low",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "summary": "SenseNova Realita",
+      "module": "tech",
+      "region": "cn",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
       "importance": "low",
       "date": "2026-12-11"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "阿维塔 10% 股权挂牌首轮延期：转让底价 31.828 亿元",
-      "summary": "IT之家 12 月 11 日消息，今日，上海联合产权交易所显示，长安汽车拟转让阿维塔科技 10% 股权的交易首轮挂牌延期，该项目信息披露截止日期已由原定的 2026 年 12 月 10 日延长至 12 月 17 日。阿维塔官方回应IT之家称：本次交易根据上海联合产权交易所相关规则，信息披露期进行了依规延长，后续进展以公司公告为准。此次挂牌转让的股权对应阿维塔科技总股本的 10%，转让底价为 31.828 亿元。IT之家注：长安汽车于 2026 年 11 月 12 日通过上海联合产权交易所挂牌转让阿维塔科技（重庆）股份有限公司 30651.4667 万股股份，占阿维塔总股本的 10%，转让底价为 31.828 亿元。按照挂牌底价计算，阿维塔整体估值约为 318.28 亿元。此前公布的挂牌条件显示，意向受让方须缴纳 5 亿元交易保证金，",
-      "module": "industry",
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "summary": "“部分前沿研究能力超出预期”",
+      "module": "tech",
       "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/040/508.htm",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "importance": "low",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+      "module": "tech",
+      "region": "cn",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "importance": "low",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "summary": "攻坚整机推理、端云协同与内生安全三道关",
+      "module": "tech",
+      "region": "cn",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "importance": "low",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "summary": "接入1.5万插件",
+      "module": "tech",
+      "region": "cn",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516515.html",
+      "importance": "low",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+      "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
+      "module": "tech",
+      "region": "cn",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516501.html",
+      "importance": "low",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
+      "summary": "全系标配3颗激光雷达+英伟达Thor",
+      "module": "tech",
+      "region": "cn",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516470.html",
+      "importance": "low",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+      "summary": "通用智能正在从屏幕走向物理世界",
+      "module": "tech",
+      "region": "cn",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516452.html",
+      "importance": "low",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "The Download: AI&#8217;s IVF gamble and Nvidia&#8217;s anti-smuggling plan",
+      "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of",
+      "module": "tech",
+      "region": "global",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
       "importance": "low",
       "date": "2026-12-11"
     },
@@ -443,222 +696,35 @@
       "date": "2026-12-11"
     },
     {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "summary": "",
-      "module": "tech",
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "module": "industry",
       "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15599",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "importance": "low",
       "date": "2026-12-11"
     },
     {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "summary": "",
-      "module": "tech",
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "module": "industry",
       "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15625",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "importance": "low",
       "date": "2026-12-11"
     },
     {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "summary": "",
-      "module": "tech",
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "module": "industry",
       "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15631",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15677",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15697",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15820",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15841",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Personal Agent Market with Verification",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15861",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15896",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Agentic Skill Attribution via Causal Graph Discovery",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15898",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Can Weight-Space Programming Misalign LLMs?",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15908",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15929",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15956",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15968",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.15994",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "What Is a Domain Theory Worth? Data Efficiency of Rule-Compiled Networks Trained by Abductive Local Credit",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.16069",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.16090",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.16098",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.16120",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.16149",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
       "importance": "low",
       "date": "2026-12-11"
     },
@@ -676,7 +742,7 @@
     {
       "id": "v4-aHR0cHM6Ly90ZWNo",
       "title": "Nvidia&#8217;s stock gives back its Huang bump entirely",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
       "module": "industry",
       "region": "global",
       "source": "TechCrunch AI",
@@ -686,58 +752,25 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Lumo Code",
-      "summary": "Private AI coding for your terminal Discussion | Link",
+      "title": "SoloRiff",
+      "summary": "An AI sales agent that writes only to likely buyers Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/proton-2",
+      "url": "https://www.producthunt.com/products/soloriff",
       "importance": "low",
       "date": "2026-12-11"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Claude Duet",
-      "summary": "Your AI coworker that spots what needs attention Discussion | Link",
+      "title": "Weaver",
+      "summary": "Your proactive AI agent for email and message Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+      "url": "https://www.producthunt.com/products/weaver-5",
       "importance": "low",
       "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-      "summary": "激辩Agent时代",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516410.html",
-      "importance": "low",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
-      "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516318.html",
-      "importance": "low",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-      "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516244.html",
-      "importance": "low",
-      "date": "2026-12-10"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
@@ -851,83 +884,6 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Exa 3.1",
-      "summary": "Faster search for AI agents, with a bigger structured index Discussion | Link",
-      "module": "community",
-      "region": "global",
-      "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/exa-ai",
-      "importance": "low",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Behavly",
-      "summary": "Agentic Analytics and Lifecycle Email for SaaS Discussion | Link",
-      "module": "community",
-      "region": "global",
-      "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/behavly-2",
-      "importance": "low",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "frugl",
-      "summary": "Fine-tune a 1B LLM on your machine. No cloud GPU. Discussion | Link",
-      "module": "community",
-      "region": "global",
-      "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/frugl-3",
-      "importance": "low",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "TouchBar Layers",
-      "summary": "Your Claude and Codex limits, live on the Touch Bar Discussion | Link",
-      "module": "community",
-      "region": "global",
-      "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/touchbar-layers",
-      "importance": "low",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Vibe Kids",
-      "summary": "Vibe coding for kids: make games & teach AI, 5-12 year olds Discussion | Link",
-      "module": "community",
-      "region": "global",
-      "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/vibe-kids",
-      "importance": "low",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516225.html",
-      "importance": "low",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "summary": "白菜价满血MiniMax H3",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516214.html",
-      "importance": "low",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
       "title": "The Download: AI maps the world, and reverse game theory",
       "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into",
       "module": "tech",
@@ -949,103 +905,81 @@
       "date": "2026-12-09"
     },
     {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "AI’s Jevons paradox may be losing steam",
-      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-      "module": "tools",
-      "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "importance": "low",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
-      "summary": "Anthropic is also releasing a curated page of public artifacts.",
-      "module": "industry",
-      "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "importance": "low",
-      "date": "2026-12-09"
-    },
-    {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Koyal TTS by Plivo",
-      "summary": "TTS for voice agents native in 14+ languages all Discussion | Link",
+      "title": "Hipshot",
+      "summary": "A waist-level camera for iPhone Duo Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/plivo",
+      "url": "https://www.producthunt.com/products/hipshot",
       "importance": "low",
-      "date": "2026-12-09"
+      "date": "2026-12-07"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Claude Explore",
-      "summary": "Find, remix, and share what people make with Claude Discussion | Link",
+      "title": "Athletica",
+      "summary": "Recovery and training for hybrid athletes Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/claude-explore",
+      "url": "https://www.producthunt.com/products/athletica-3",
       "importance": "low",
-      "date": "2026-12-09"
+      "date": "2026-12-03"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models",
-      "module": "tech",
-      "region": "global",
-      "source": "MIT Tech Review",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "importance": "low",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Upcycle",
-      "summary": "Turn your Bluetooth exercise bike into a smart trainer Discussion | Link",
+      "title": "KanaSensei",
+      "summary": "Learn hiragana, katakana and JLPT kanji Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/upcycle",
+      "url": "https://www.producthunt.com/products/kanasensei",
+      "importance": "low",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Amazon Trainium3SR",
+      "summary": "AWS's two-chip inference system for faster token output Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/amazon-trainium3sr",
       "importance": "low",
       "date": "2026-12-02"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Solar Mini 4.5 by Upstage",
-      "summary": "A compact AI model for coding and document agents Discussion | Link",
-      "module": "tech",
-      "region": "global",
-      "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/solar-mini-4-5-by-upstage",
-      "importance": "low",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Tacit Headphones",
-      "summary": "Headphones that turn silently mouthed words into AI prompts Discussion | Link",
+      "title": "Tickabee",
+      "summary": "Schedule social media inside ChatGPT and Claude Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/tacit-headphones",
+      "url": "https://www.producthunt.com/products/tickabee",
       "importance": "low",
-      "date": "2026-12-01"
+      "date": "2026-11-10"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Altertable.ai",
-      "summary": "The agentic platform that puts your company data to work Discussion | Link",
+      "title": "Tabifai",
+      "summary": "AI builds and repairs your web scrapers Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/altertable",
+      "url": "https://www.producthunt.com/products/tabifai",
       "importance": "low",
-      "date": "2026-12-01"
+      "date": "2026-10-29"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "SidePulse",
+      "summary": "Your AI agents’ status, glowing in your MacBook’s SD slot Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/sidepulse",
+      "importance": "low",
+      "date": "2026-10-16"
     },
     {
       "id": "v4-aHR0cHM6Ly9zeW5j",
