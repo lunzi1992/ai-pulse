@@ -3,11 +3,15 @@
     "title": "AI Pulse",
     "subtitle": "全球 AI 资讯每日聚合",
     "description": "国内 + 国际 | 行业动态 | 技术进展 | 社区洞察 | 工具与应用",
-    "lastUpdate": "2026-12-13",
-    "updatedAt": "2026-12-13T08:59:30.115Z",
+    "lastUpdate": "2026-12-14",
+    "updatedAt": "2026-12-14T09:22:15.516Z",
     "version": "4.0"
   },
   "hotKeywords": [
+    {
+      "name": "LINK",
+      "count": 18
+    },
     {
       "name": "之家",
       "count": 17
@@ -18,27 +22,19 @@
     },
     {
       "name": "DISCUSSION",
-      "count": 12
-    },
-    {
-      "name": "LINK",
-      "count": 12
+      "count": 16
     },
     {
       "name": "DeepSeek",
       "count": 11
     },
     {
-      "name": "NVIDIA",
+      "name": "RESEARCHERS",
       "count": 11
     },
     {
-      "name": "Agent",
+      "name": "OpenAI",
       "count": 10
-    },
-    {
-      "name": "RESEARCHERS",
-      "count": 9
     },
     {
       "name": "POST",
@@ -53,23 +49,23 @@
       "count": 9
     },
     {
-      "name": "GPT-",
-      "count": 8
-    },
-    {
-      "name": "OpenAI",
-      "count": 8
-    },
-    {
       "name": "MODELS",
+      "count": 9
+    },
+    {
+      "name": "AGENT",
       "count": 8
     },
     {
-      "name": "CHATGPT",
+      "name": "HBM",
       "count": 7
     },
     {
-      "name": "CEO",
+      "name": "DEEPSEEK-V",
+      "count": 7
+    },
+    {
+      "name": "Agent",
       "count": 7
     },
     {
@@ -77,71 +73,196 @@
       "count": 7
     },
     {
+      "name": "WORLD",
+      "count": 7
+    },
+    {
       "name": "SYNCED",
       "count": 7
     },
     {
-      "name": "DATA",
+      "name": "WORKBUDDY",
       "count": 7
     },
     {
-      "name": "MINIMAX",
+      "name": "SYSTEMS",
       "count": 7
     }
   ],
   "news": [
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
-      "summary": "IT之家 12 月 13 日消息，在 GEIA 中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型与数据论坛，发表主题演讲《加速场景部署，不再等待具身智能的 ChatGPT 时刻》。IT之家注：“ChatGPT 时刻”原指 2022 年 11 月底 ChatGPT 发布后带来的爆发式突破，如今常用来比喻某个 AI 细分赛道从技术探索跨入规模化应用的关键拐点。据介绍，过去几年，行业一直在期待具身智能迎来自己的 ChatGPT 时刻。随着通用大模型在视觉理解、空间推理和长程任务规划等方面不断突破，这一时刻似乎正在临近。叶杨笙表示，不必等待具身智能的“ChatGPT 时刻”，关键是把模型能力变成真实作业能力；模型越强，越要打通底层控制、现场响应与长程规划。按其判断，具身智能竞争不只在模型，也在工程落地和数据回流。我们未必能够决定 GPT 时刻什么时候到来，但可以决定，",
-      "module": "tech",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/190.htm",
-      "importance": "high",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”",
-      "summary": "IT之家 12 月 13 日消息，博主 Dylan Barket 于前天发布一段视频，配文称“Cybercab 被一只猫咪‘挟持’”，视频展示了显示一只猫咪坐在 Cybercab 前方，迟迟不肯离开，导致车辆无法继续前进。▲ Dylan Barket 视频截取帧Barket 在评论中透露，事发地点位于美国迈阿密 SW 13th Avenue 街道，这条街上不仅有猫，还有不少鸡，有时候公鸡也会站在道路中央，直到司机缓慢向前行驶才肯让路。对此，特斯拉 CEO 埃隆・马斯克回应称，相关改进措施正在准备中。不过其并未透露特斯拉具体准备如何解决这一问题，也没有给出相关改进措施的发布时间。这段视频发布前一天，特斯拉刚刚在迈阿密推出 Cybercab 无人驾驶出租车服务，单次乘车费用为 5 美元（IT之家注：现汇率约合 33.5 元人民币），这也是该车型首次在得克萨斯州以外的城市提供服务。",
+      "title": "消息称三星电子将于明年 3 月全球首次量产 HBM4E",
+      "summary": "IT之家 12 月 14 日消息，据韩媒 Sedaily 报道，三星电子将于明年 3 月成为全球首家量产第七代 HBM 产品 HBM4E 的存储半导体企业。为了配合英伟达下一代人工智能加速器“Vera Rubin Ultra”的上市，三星电子将原定于明年上半年的量产时间提前了约 3 个月。IT之家从报道获悉，三星电子已向主要供应链合作伙伴通报了调整后的生产日程，将 HBM4E 的量产时间从原定的明年上半年提前至明年 3 月左右。此前，三星电子曾在第三季度业绩发布电话会议上表示，将于明年上半年启动 HBM4E 量产，并从下半年开始正式扩大产能。三星电子今年 5 月在全球首次向客户供应了将 12 颗 DRAM 芯片（裸片，Core Die）垂直堆叠而成的 12 层 HBM4E 样品后，一直在验证量产所需的工艺技术。三星电子的 HBM4E 以 12 层堆叠为基准，单颗容量达 48GB，",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/178.htm",
+      "url": "https://www.ithome.com/1/041/635.htm",
+      "importance": "high",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "微软回应 XBOX 玩家解锁《GTA6》第二章成就后遭封禁：AI 审核工具误判，已修复并解封",
+      "summary": "IT之家 12 月 14 日消息，据游戏媒体 IGN 今天报道，微软现已承认，XBOX 平台的 AI 审核工具导致部分《GTA6》玩家账号被误封。据IT之家了解，《GTA6》会在玩家完成第二章“失乐园”的所有主线任务、前往罪恶城时，自动解锁“奶 *、屁股、毒资”成就。在默认设置下，XBOX 会自动将成就解锁记录发布至公开活动动态。随后有部分恶意用户发现，只要举报这条活动动态就可以触发 XBOX 的 AI 审核，让被举报的玩家封号。随后开始有人专门搜索公开活动动态的玩家并一一点举报，由于 AI 审核工具无法区分玩家主动发布的粗口言论与成就记录，导致账号全部被误封。一名受影响的玩家透露，其账号被封禁两天，而且由于处罚时间很短，无法提交申诉。此次处罚还会计入账号违规记录，多次违规可能导致永久封禁。微软对此回应称：“部分包含粗俗用语的成就自动分享到网上，并遭到其他玩家举报后，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/634.htm",
+      "importance": "high",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "2027 北京亦庄人形机器人半马明年 4 月开跑：竞速组取消遥控操作，取消备用机器人",
+      "summary": "IT之家 12 月 14 日消息，据央视新闻报道，12 月 14 日，北京亦庄宣布将于 2027 年 4 月 18 日举办人形机器人半程马拉松和北京亦庄半程马拉松。2027 年人形机器人半程马拉松将突出“更稳定、更安全、更自主、更拟人”四大技术导向。竞速组取消遥控操作，感知、决策、执行须由机器人自己完成；鼓励机器人跌倒后自主复位、起身，考验机器人动态平衡与运动控制能力；队伍可自选是否使用跟随车，选择跟随车保障将予以罚时，逐步取消“人机辅助参赛”模式。此外，保障条件同步调整，补给站从 7 个精简到 4 个，引导赛队优化能源管理、少换电甚至不换电。实行“一机到底”新规 —— 取消备用机器人，每台机器人须独立跑完全程，重点检验机器人的结构可靠性、运行稳定性。竞速组除冠、亚、季军奖项外，还增设极限耐力、极限自主等单项奖，鼓励单电池完赛、全程自主决策与执行，推动机器人能力边界的突破。增设风采展示组，",
+      "module": "tech",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/611.htm",
+      "importance": "high",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名",
+      "summary": "IT之家 12 月 14 日消息，Arena（arena.ai）平台第 50 周（2026 年 12 月 7 日 ~12 月 13 日）大模型榜单已更新。本周最大看点集中在前端开发与智能体两个高权重维度：OpenAI 最新旗舰 GPT-6.3 Astra (Max) 于 12 月 13 日发布，首秀即以 1951 分空降前端开发榜榜首，同时以 1385.0 的成绩位列智能体榜第 2 名；国产阵营中，MiniMax 12 月 4 日发布的 MiniMax M4 前端开发榜首秀 1733 分、直接杀入第 13 名，成为本期国产模型中最亮眼的新面孔。IT之家注：本榜单基于 Arena（arena.ai）平台匿名盲测投票，通过 ELO（智能体榜为百分比信号）计算排名，反映用户主观偏好而非绝对能力测试；不同分榜相互独立，不宜跨榜比较，分差在误差范围内均视为并列，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/580.htm",
+      "importance": "high",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "华为、小米、OPPO、vivo、荣耀、字节、腾讯、百度、淘天、快手等签署自律公约，用户可关闭个性化推荐",
+      "summary": "IT之家 12 月 14 日消息，中国信通院今日发文，智能终端匿名标识符是移动互联网生态的重要基础，在数字经济发展中发挥了不可或缺的支撑作用，有效应用于广告投放与效果监测、用户个性化内容推荐、安全风险防控、应用分析统计等场景，在兼顾产业商业需求、落实用户隐私保护方面发挥了积极作用。为进一步强化智能终端匿名标识符数据安全管理，引导相关主体切实履行安全保护责任，在工业和信息化部网络安全管理局的指导下，中国信通院组织制定了《智能终端匿名标识符数据安全管理自律公约》（以下简称《公约》），得到相关单位的积极响应。2026 年 12 月 2 日，《公约》发布仪式在 2026（第二届）“人工智能 +”产业生态大会 —AI 营销安全治理与高质量发展论坛上举办。工业和信息化部网络安全管理局数据安全处处长苗琳、中国互联网协会副秘书长裴玮、中国信通院总工程师魏然与《公约》首批签署单位代表一同发布了《公约》。",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/599.htm",
+      "importance": "high",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "对齐原厂，阿里云百炼平台将调整 DeepSeek 模型闲时策略",
+      "summary": "IT之家 12 月 14 日消息，阿里云今日发布公告，大模型服务平台百炼将于北京时间 2026 年 12 月 18 日 00:00:00 起（以实际变更时间为准）对 DeepSeek 系列模型的闲忙时计费时段进行调整，扩大空闲时段（闲时）优惠覆盖范围，使其对齐原厂策略。本次变更涉及以下模型：deepseek-v4.1-flash-1017deepseek-v4.1-flashdeepseek-v4-pro-0813deepseek-v4-flash-0731官方表示，本次仅扩充闲时覆盖时段，上述 DeepSeek 模型的忙时、闲时单价均保持不变。本次调整同时覆盖 API 按量付费及 Token Plan（个人版与团队版）场景，适用于相关模型已上架的全部地域。IT之家附阿里云百炼 DeepSeek 模型价格如下：",
+      "module": "tech",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/573.htm",
+      "importance": "high",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "阅文集团 CEO 侯晓楠发全员信：汇报关系不超过三层，所有干部都要深入一线",
+      "summary": "IT之家 12 月 14 日消息，据凤凰网科技今天报道，阅文集团 CEO 兼总裁侯晓楠近日发布全员信，提出推进组织扁平化、严格执行“负责人制”，并成立业务委员会。IT之家从原报道获悉，该全员信提出压缩汇报线、实行“负责人制”，公司仅设公司负责人、业务（职能）负责人、项目负责人三类负责人。业务负责人对经营结果和团队负责，项目负责人对项目成效负责。从一线同事到公司负责人，原则上汇报关系不超过三层简化管理，快速应战。所有干部都要深入一线，亲自带业务和项目。据悉，这是阅文 2023 年成立四大事业部之后的又一次组织调整。2023 年的重点是整合业务条线，让分散的业务板块加强协同。此次调整发生在 AI 持续重塑内容产业的背景下。此外侯晓楠还提出，阅文集团应该支持组织向扁平化、敏捷化转型，主动拥抱 AI 在 IP 全产业链上的发展机会。",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/566.htm",
+      "importance": "high",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "赛力斯发布物理 AI 品牌 AIROB，12 月 17 日将发布首款消费级四足机器人",
+      "summary": "IT之家 12 月 14 日消息，赛力斯今日发布物理 AI 品牌 AIROB，AIROB 由 AI 与 ROBOT 缩合而成。赛力斯称，要把经过整车验证的工程能力迁移到更多机器人形态上，持续打造能长期与人共处的下一代智能体。12 月 17 日，AIROB 将发布首款消费级四足机器人。目前，AIROB 人形机器人已进入赛力斯超级工厂，在真实生产任务中持续工作。IT之家注意到，按照赛力斯的规划，未来 AIROB 将围绕工业、服务、消费三个方向展开探索，拓展产品矩阵，并建设开放技术平台。",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/560.htm",
+      "importance": "high",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "马斯克：所有搭载 AI4 硬件的特斯拉车型均具备成为 Robotaxi 的能力",
+      "summary": "IT之家 12 月 14 日消息，埃隆 · 马斯克表示，Cybercab 并非特斯拉唯一为 Robotaxi（自动驾驶出租车）打造的车型。他指出，目前所有搭载 AI4 硬件下线的特斯拉汽车均已具备成为 Robotaxi 的能力，而 Cybercab 的主要存在意义在于进一步降低每一英里的自动驾驶运营成本。“Cybercab V1 只是对‘每英里全包成本’的极致优化。所有搭载 AI4 硬件的汽车都有能力成为 Robotaxi。”马斯克当地时间周日晚间在 X 平台上写道。他当时引用了 X 用户 Jesse Peltan 的帖子，Peltan 表示不理解为什么人们对特斯拉每年生产数百万辆 Robotaxi 感到“如此难以置信”，毕竟特斯拉“每年已经生产数百万辆具备 Robotaxi 能力的汽车”，而 Cybercab “则是为更高的运营效率而设计的”。针对 Peltan 周六晚间发布的类似观点，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/558.htm",
+      "importance": "high",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "华硕、ROG 双品牌 CES 2027 发布会均定档 2027 年 1 月 5 日",
+      "summary": "IT之家 12 月 14 日消息，华硕 (ASUS) 今日宣布，其主品牌与高端电竞子品牌玩家国度 (ROG) 均将于当地时间 1 月 5 日举行 CES 2027 虚拟发布会。其中，华硕发布会题为 \"Ubiquitous AI. Incredible Possibilities\"（无处不在的 AI，无穷无尽的可能），将于太平洋标准时间当日 15:00 举行；ROG 发布会题为 \"Explore the ROG Lab\"（探索 ROG 实验室），落在较晚的当日 19:00。在主品牌发布会上，华硕将推出代理式 AI 生态系统，展示基于 AMD、英特尔、英伟达、高通 AI 平台的笔记本电脑、台式机、迷你主机、工作站及生态系统解决方案，并带来新一代华硕 Zenni Agent 智能助手。而对于 ROG 发布会，",
+      "module": "tech",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/496.htm",
+      "importance": "high",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "豆包手机系统级智能体服务今晚下线，消息称努比亚 M153 及 NaviX Ultra 用户可获补偿",
+      "summary": "IT之家 12 月 14 日消息，豆包手机助手团队今天（12 月 14 日）在社区发布公告，称因功能调整，将于今晚 22 点下线系统级智能体服务，涉及努比亚 M153 和努比亚 NaviX Ultra 两款机型，相应机型的豆包 App 及语音助手等功能仍能正常使用。经IT之家读者“要多少给多少”在评论区透露，豆包为 Navi X Ultra 和 M153 用户提供了补偿，具体如下：Navi X Ultra 用户补偿：努比亚 M153 一台 / 努比亚平板 Pro 一台 / 豆包加强版会员 1 年（三选一）；M153 用户补偿：补偿一台 U30 Pro 随身 WiFi。公开信息显示，努比亚 M153 是豆包手机助手技术预览版首款体验机型，于 2025 年 12 月登场，其主打“AI 操作手机”功能，相应功能可根据用户指令在多款应用间自动跳转，",
+      "module": "tools",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/493.htm",
+      "importance": "high",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "summary": "如何组织智能成为关键命题",
+      "module": "tech",
+      "region": "cn",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516918.html",
       "importance": "high",
       "date": "2026-12-13"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机",
-      "summary": "IT之家 12 月 13 日消息，2026 昇腾开源软件大会昨日（12 日）召开。软通动力联合华为发布首个基于 MindAgent 的智能体一体机 —— 软通动力智能体一体机。▲ 华为边缘计算和一体机开发部长张俊怡（右）、软通动力副总裁于涛（左）IT之家注：MindAgent 是华为推出的企业级 Agent 使能套件，基于 JiuwenAgentOS 构建。华为称 MindAgent 把通用能力提前做好，企业和伙伴无需耗费大量时间精力投入重复建设，只需围绕真实业务流程做定制、对接和验证，就能快速赋能业务，实现 AI 提效落地。软通动力宣称，该一体机并非仅仅是一台“装了大模型”的智算服务器，而是一个可直接上岗的智能体运行环境。据介绍，软通动力智能体一体机构成如下：基础设施层：软通华方基于昇腾 950 系列的 AI 服务器，主力型号软通华方超强 A650E/A650。",
-      "module": "tech",
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+      "module": "industry",
       "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/172.htm",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516837.html",
       "importance": "high",
       "date": "2026-12-13"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "20 分钟搓出《王者荣耀》、基本战斗系统全有：猎豹移动傅盛自曝“特别兴奋”，已全面换成 GPT-6.3 在用",
-      "summary": "IT之家 12 月 13 日消息，昨日，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。猎豹移动董事长兼 CEO 傅盛昨日在个人微信公众号发文，分享了自己上手 OpenAI 最新发布的 GPT-6.3 的体验。他透露，自己让刚发布的 GPT-6.3 做一个网页版的《王者荣耀》，它只用了 5 分钟，而上个月自己让 Fable 5.2 忙活了整整一晚上，还前前后后还追着改了好几轮。据傅盛介绍，使用 GPT-6.3 做出来的网页版《王者荣耀》五个英雄能选，5V5 人机对战，小地图、摇杆、三个技能、防御塔、击杀播报，基本的战斗系统全都有。相比 Fable 5.2，这次 GPT-6.3 自己调动多个 Agent 并行干活，5 分钟就交付了一个具备基本战斗系统的版本。同时，",
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "summary": "数学家已验证",
       "module": "tech",
       "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/165.htm",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516751.html",
       "importance": "high",
       "date": "2026-12-13"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "多项脑机接口诊疗首台（套）设备在天津发布，涉及意识障碍、重症脑损伤等领域",
-      "summary": "IT之家 12 月 13 日消息，12 月 12 日，全国首届神经重症脑机接口大会召开。本次大会由天津大学、教育部神经重症医药基础研究创新中心、先进医用材料与医疗器械全国重点实验室、脑机接口技术全国重点实验室共同主办。作为本次大会的重要成果，大会正式发布多款基于脑机接口技术的多项神经重症相关科研成果，为意识障碍、重症脑损伤、卒中后功能障碍等神经重症患者带来福音。IT之家汇总如下：在多模态检测方面：“神工-神海”脑积水快速诊断辅助系统自动计算六大脑脊液（CSF）循环动力学参数，在 30 分钟内即可为分流手术疗效评估提供量化依据；“神工-神光”多参数重症监护仪集成三项无创脑功能监测技术，实现“一体化脑功能监护平台”；“神工-神毫”双毫级时空分辨无创脑电记录系统聚焦无创脑电信号空间定位难题，同步实现毫米级空间分辨率与毫秒级时间分辨率，为癫痫的早期诊断、术前评估及个性化治疗提供科学依据。",
-      "module": "tech",
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "summary": "奥特曼：OpenAI彻底回来了",
+      "module": "industry",
       "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/163.htm",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516739.html",
+      "importance": "high",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "module": "tech",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "importance": "high",
       "date": "2026-12-13"
     },
@@ -166,17 +287,6 @@
       "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
       "importance": "high",
       "date": "2026-12-12"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-      "module": "industry",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516523.html",
-      "importance": "high",
-      "date": "2026-12-11"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
@@ -311,26 +421,37 @@
       "date": "2025-04-16"
     },
     {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "华为昇腾：“国芯训国模”是必经之路，头部大模型全链路适配提速",
-      "summary": "IT之家 12 月 13 日消息，12 月 12 日，2026 昇腾开源软件大会在北京中关村国际创新中心举办。本届大会以“AI 新时代共建新生态”为主题，汇集头部模型厂商、行业客户及主流开源社区参与者，围绕昇腾开源软件的技术实践与落地成果展开深度交流。大会当天上午主论坛结束后，华为昇腾相关发言人接受了多家媒体的采访，IT之家也参与了本次采访，现在不妨将采访过程中谈到的一些重点话题给大家做一个报道。在采访的开始，有媒体问及当前头部大模型厂商在昇腾平台的应用进展，以及后续核心业务迁移的趋势。华为昇腾发言人表示，昇腾与 DeepSeek 的合作已经覆盖训练加速算子、通信算子到推理部署的全链路，双方联合推出的开源算子库包含训练与推理两类加速能力，其中针对昇腾超节点的专属优化方案、联合打磨的推理引擎，共同将生产级部署性能推至新高度，成为国产大模型与自主硬件协同创新的标杆。在此标杆效应下，",
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming",
+      "summary": "",
       "module": "tech",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/169.htm",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17594",
       "importance": "medium",
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     },
     {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "华为举办 2026 昇腾开源软件大会，MiniMax、Kimi 等公布合作成果",
-      "summary": "IT之家 12 月 13 日消息，12 月 12 日，2026 昇腾开源软件大会在北京中关村国际创新中心举办，本次大会以“AI 新时代共建新生态”为主题，汇集头部模型厂商、行业客户及主流开源社区参与者，围绕昇腾开源软件的技术实践与落地成果展开交流。IT之家也受邀参加本次大会。大会一开场，华为副总裁、计算产品线总裁张熙伟在致辞中表示，昇腾将持续推进技术原生创新，提升软件生态易用性，围绕融合算子、并行加速、系统稳定性等方向打磨技术能力，支撑下一代 10T 级模型预训练需求。同时，昇腾将深化与 Triton、PyTorch、vLLM、SGLang、verl 等第三方开源社区的合作，以原生共建模式支撑开发者自主创新，并面向 Agentic AI、Physical AI、自动驾驶等前沿领域持续投入研发资源。本次大会的一大看点，",
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "summary": "",
       "module": "tech",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/126.htm",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17741",
       "importance": "medium",
-      "date": "2026-12-13"
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17756",
+      "importance": "medium",
+      "date": "2026-12-14"
     },
     {
       "id": "v4-aHR0cHM6Ly90ZWNo",
@@ -378,111 +499,342 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器",
-      "summary": "IT之家 12 月 13 日消息，铁威马 F2-213 两盘位 NAS 现已在京东开售，补贴到手价约 1439.1 元。该产品采用八核处理器，最高可扩容至 64TB。据介绍，该产品具备两个 SATA 盘位，总容量可达 64TB，可存储 1500 万张高清照片或 2 万部电影。搭载 RK3576 八核心 SoC，拥有 6TOPS NPU，配备 2.5G 网络接口。同时，该产品提供本地 AI 相册管理、多媒体服务等功能。搭载全新 TOS 7 操作系统，桌面更加直观，满足用户个性化需求。拥有全场景 AI 自动化能力、跨终端无缝协同等功能。支持 TRAID 磁盘阵列、多重安全防御。此外，该产品支持 SMB、AFP、SFTP / FTP、iSCSI 等文件服务，轻松创建文件服务器、邮件服务器、Web 服务器、FTP 服务器、MySQL 服务器和 CRM 等。",
+      "title": "长安汽车：全资子公司天枢科技拟公开挂牌增资扩股，增资金额不超过 80 亿元",
+      "summary": "IT之家 12 月 14 日消息，长安汽车今日公告，全资子公司天枢科技拟以公开挂牌方式增资扩股，增资金额不超过 80 亿元。其中控股股东辰致集团、间接控股股东中国长安汽车拟分别增资 3 亿元、26 亿元；公司放弃优先认缴权。评估值 62.03 亿元，增值率 80.89%。交易尚需股东会批准。IT之家注意到，今年 11 月，重庆长安科技有限责任公司发生工商变更，企业名称变更为天枢科技（重庆）有限责任公司。该公司成立于 2022 年 12 月，经营范围包括人工智能应用软件开发、智能车载设备制造、汽车零部件研发、汽车零部件及配件制造等。据悉，在长安汽车的架构中，天枢科技是其智能化投入的落地主体。2022 年，长安曾规划，未来十年，将总投入 2000 亿打造长安汽车，特别是，将以长安科技（即现在的天枢科技）为中心，在新汽车科技产业链累计投入超 1500 亿元。",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/191.htm",
+      "url": "https://www.ithome.com/1/041/639.htm",
       "importance": "low",
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
-      "summary": "IT之家 12 月 13 日消息，MiniMax 今日表示，近期部分用户反馈了 M Plan 中的 MiniMax M4 消耗速度问题。官方认为，目前解决这个问题的实质是提供不同价格档位的模型选择。但是太多的选择又会造成效果的割裂。鉴于 DeepSeek Flash 是目前国产最好的 Flash 模型，即日起，M Plan 订阅套餐除了自有模型，也正式支持自部署的 DeepSeek Flash 模型，用户可在 MiniMax Code 及任何 Agent 工具中直接使用。同时，我们会持续聚焦 M 系列模型训练迭代，追求智能上限的同时，也致力于为开发者提供最佳效率的综合体验。据介绍，针对真实 Agent 中截然不同的任务，用户可以动态选择，实现更合理的搭配：对于高度依赖全局状态一致性的复杂任务，直接用 MiniMax M4 单模型端到端执行，消除多智能体协调与上下文中转损耗，",
+      "title": "某厂子系 2nm 性能旗舰外围配置曝光，预计为小米 REDMI K100 系列",
+      "summary": "IT之家 12 月 14 日消息，博主 @数码闲聊站 今日曝光某厂子系 2nm 性能旗舰，预计归属小米 REDMI K100 系列。据其爆料，该机除了搭载顶级屏，还配备双 1115 系对称式双扬声器 + 相对大尺寸马达，带来硬件级新联调，疑似提供 AI 键，支持 3D 超声波指纹、IP68/IP69 防尘防水、USB 3.2 接口等等。该博主还在评论区进一步透露，该机搭载顶级 2K 超高刷四等边显示屏。结合该博主此前的爆料习惯，该机预计为小米 REDMI 旗下，具体命名暂时未知，评论区有网友推测为 REDMI K100 系列。12 月 3 日，该博主已经曝光某子系旗舰新机部分规格，称其预计明年上半年推出。该机搭载第六代骁龙 8 至尊版处理器 + 独显芯片，顶配版提供 16GB+1TB 版本，支持全局超高刷，并带来“行业最新最强主动散热风扇”。当时，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/571.htm",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "腾讯 WorkBuddy 开放平台上线第三方应用分享能力，支持 Windows、macOS、iOS、Android 和鸿蒙系统",
+      "summary": "IT之家 12 月 14 日消息，腾讯云 12 月 10 日宣布，WorkBuddy 开放平台开放了「第三方应用分享接入」能力，开发者可以给自己的应用加上一个分享到 WorkBuddy 的入口。接入后，用户在应用里点一下分享，选中 WorkBuddy，文本、链接、图片或文件就会自动带入会话输入框。不仅省去下载、复制、粘贴、上传的操作，也能保留分享信息的原始文件格式。IT之家注意到，目前，分享能力已支持 Windows、macOS、iOS、Android 和鸿蒙系统。▲ 一键把腾讯网盘的文件分享到 WorkBuddy▲ 一键把 QQ 浏览器中的新闻网页分享到 WorkBuddy延伸阅读WorkBuddy 是腾讯于 2026 年 3 月推出的 AI 原生桌面智能体工作台，可自主拆解任务并在用户授权目录内直接读写本地 Word、Excel、PPT、PDF 等文件，默认搭载腾讯混元 Hy4 模型。",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/567.htm",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "比亚迪海狮 08 首次 OTA 升级：汽车行业首个超级 AI 智能体迪迪虾上车",
+      "summary": "IT之家 12 月 14 日消息，比亚迪汽车今日公布海狮 08 首次 OTA 更新内容，本次升级新增功能 15 项、优化 8 项，核心为汽车行业首个超级 AI 智能体“迪迪虾”上车。官方介绍称，超级 AI 智能体迪迪虾全新上线，支持七分屏与全屏显示，AI 空间、人设、技能、生态朋友圈集中在一个入口，常用功能一屏直达。IT之家附新增智能体功能如下：迪迪虾 AI 空间：语音唤醒后数字人形象在眼前，陪聊解闷，支持百变闲聊风格；迪迪虾人设：形象、音色、回复风格随心切换，自定义智能体搭子；迪迪虾技能：推荐技能（原快捷指令 App）、场景模式、智慧物联协同，可创建“我的技能”；生态智能体：闪购、酒店、短剧等接入，订餐外卖等生活服务“一语直达”；导航智能体：模糊描述、多点行程都能听懂，可查攻略并直接发起导航；影音智能体：凭一句歌词、片段或台词模糊搜索，找到歌、书和剧；",
+      "module": "tools",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/563.htm",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "特斯拉 FSD 监督版订阅地区名单新增中国",
+      "summary": "IT之家 12 月 14 日消息，特斯拉官网最新显示，特斯拉 FSD（Full Self-Driving，完全自动驾驶）监督版已开放订阅（Subscriptions）的地区名单中已包含中国（China）。不过，目前特斯拉中国官网尚未出现相关订阅页面。据IT之家此前报道，本月初，根据特斯拉中国官网信息及官方软件更新公告，特斯拉已开始面向中国大陆地区分批次推送“特斯拉辅助驾驶”（Tesla Assisted Driving）功能，涉及软件版本为 2026.26.300.12 及 2026.14.300.5。同时，特斯拉中国官网的辅助驾驶产品选项出现调整。EAP（增强版自动辅助驾驶）的购买入口已从官网下架，当前仅保留售价 6.4 万元的“特斯拉辅助驾驶套件”。此次升级的“特斯拉辅助驾驶”在驾驶人监管下，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/548.htm",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "字节火山引擎预告：Seedance 全新版本即将亮相",
+      "summary": "IT之家 12 月 14 日消息，字节火山引擎今日宣布，2026 火山引擎 FORCE 原动力大会将于 12 月 16 日至 18 日在上海举办，Seedance 全新版本即将亮相。IT之家注意到，阿里巴巴上周推出 AI 视频生成模型 HappyWan，引发外界关注。据蓝鲸科技 12 月 11 日报道，Seedance 已经在酝酿新模型应战，知情人士称新版本预计不会直接推出 3.0，而是先推出 Seedance 2.6，依旧提升了长视频生成能力，对标 HappyWan 主打的 45 秒单次生成。",
+      "module": "tools",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/541.htm",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17452",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17453",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "When Should Agents Build Reusable Tools?",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17463",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17495",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17521",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "The Agreement Trap in Human-AI Decision-Making",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17588",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17637",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17669",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17689",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17732",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "IIT Patna at \"ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures\"",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.17751",
+      "importance": "low",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
       "module": "tech",
       "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/188.htm",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516849.html",
       "importance": "low",
       "date": "2026-12-13"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "倍思飓风 8 号 200W 桌面充电站开售：自带 4 根伸缩线共 5C+1A、风冷散热，699 元",
-      "summary": "IT之家 12 月 13 日消息，倍思飓风 8 号 200W 桌面充电站现已开售，售价 699 元。倍思飓风 8 号总功率最高 200W，单口最高 140W 输出，支持 90W 小米澎湃有线秒充；搭载直流离心高速涡扇，实现 140W 满载输出 72 小时不降速，风扇开启 10 分钟可让温度直降 12℃。倍思飓风 8 号自带 4 根 USB-C 伸缩线，采用 3 根 80cm 短线 + 1 根 120cm 长线的组合设计，另有 1C+1A 双接口，总共支持 6 口同时满载充电。这款产品搭载 BaseusView 2.0 TFT 智能体感交互屏，可实时显示各口输出功率、分流状态与充电温度；支持 Baseus App 智联，可在手机端自定义分配各接口的功率数值、上传图片定制专属屏保，支持 OTA 升级。IT之家附这款产品主要参数：京东倍思 飓风 8 号 200W 桌面充电站 699 元直达链接",
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 &#124; MEET2027",
+      "summary": "“AI时代的奈飞正在冉冉升起”",
+      "module": "tech",
+      "region": "cn",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516815.html",
+      "importance": "low",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "module": "industry",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "importance": "low",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "module": "industry",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "importance": "low",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
       "module": "tools",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/185.htm",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
       "importance": "low",
       "date": "2026-12-13"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
-      "summary": "IT之家 12 月 13 日消息，据 Businesskorea 报道，12 月 11 日，SK 集团会长崔泰源在首尔出席韩国银行与大韩商工会议所联合研讨会并与韩国央行行长申铉松对话，期间驳斥了 AI 泡沫担忧，预测 AI 与存储半导体需求均将保持强劲。崔泰源认为，AI 智能体和人形机器人的兴起正从根本上使 IT 需求与人口数量脱钩，预示着存储需求爆发式增长时代的到来。他同时承认，如何从巨额 AI 基础设施投资中实现盈利仍是单独挑战，具体情况因行业和时机而异；但他强调，存储需求将保持强劲。崔泰源指出，过去 AI 需求由超大规模云服务商和消费者推动，而如今物理 AI、AI 智能体和人形机器人等新驱动力正在出现。崔泰源还认为，旨在减少存储器使用量的技术进步反而可能刺激更大需求；降低 AI 数据中心建设成本将加快投资，并推动 AI 在各领域普及。IT之家注意到，谈及 AI 对劳动力的影响，",
-      "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/182.htm",
+      "title": "Searchlight",
+      "summary": "Search Mac apps, files and your Codex and Claude threads Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/searchlight-3",
       "importance": "low",
       "date": "2026-12-13"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面",
-      "summary": "IT之家 12 月 13 日消息，据韩媒 ChosunBiz 今天报道，三星电子正考虑向韩国 AI 芯片设计企业 Rebellions 投资约 3,000 亿韩元（IT之家注：现汇率约合 15.08 亿元人民币），以获取该公司的股权。据业内人士透露，三星电子近期正通过其美国法人，与 Rebellions 商讨投资事宜，目前市场讨论的投资金额约为 3,000 亿韩元（现汇率约合 15.08 亿元人民币）。据悉，此次投资可能将 Rebellions 的估值推到 5 万亿韩元（现汇率约合 251.3 亿元人民币），但具体投资方式、金额等交易条件尚未最终确定。Rebellions 成立于 2020 年，是一家专注于开发 AI 神经网络处理器（IT之家注：NPU）的 Fabless 芯片设计企业。三星电子此前已与 Rebellions 在半导体生产领域展开合作。",
-      "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/175.htm",
+      "title": "PixVerse V7",
+      "summary": "A flagship AI video model for fast, precise production Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/pixverse",
       "importance": "low",
       "date": "2026-12-13"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "马斯克：手动驾驶燃油车就像骑马时用翻盖手机，自动驾驶电动汽车将承担约 100% 行驶里程",
-      "summary": "IT之家 12 月 13 日消息，特斯拉 CEO 埃隆・马斯克今日在 X 平台回应一位博主关于 Cybercab 的帖子时表示，手动驾驶燃油车就像骑马时用翻盖手机，完全自动驾驶的电动汽车将承担约 100% 的行驶里程。该博主在 X 发帖称，Cybercab 将让拥有私家车这件事显得很不划算，无需车贷、保险、加油、找车位与维保，每天花在开车上的一小时将变成自由时间，安全性约为人类驾驶员的十倍。马斯克回应称：“正如我多年前所说，手动驾驶燃油车就像骑马时用翻盖手机。完全自动驾驶的电动汽车将承担约 100% 的行驶里程。显然如此。”IT之家注意到，马斯克在特斯拉 2019 年度股东大会上首次提出这一比喻，称未来购买没有自动驾驶能力的燃油汽车，就像是今天有人骑马并使用翻盖手机。2025 年 12 月 17 日，马斯克在回应网友关于美国汽车制造商电动化转型的评论时再次重提，",
-      "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/173.htm",
-      "importance": "low",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "全日空遭疑似网络攻击后暂停网上会员服务，航班运营未受影响",
-      "summary": "IT之家 12 月 13 日消息，日本全日空航空公司（All Nippon Airways Co.）当地时间周日表示，在检测到有人试图非法入侵其电脑系统后，公司已暂停包括在线预订在内的会员服务，但航班运营未受影响。IT之家注意到，该公司呼吁 ANA 里程俱乐部（ANA Mileage Club）的会员在进行预订或使用其他服务时，不要使用会员信息登录。全日空表示，乘客可以通过输入姓名和预订号码来使用在线值机服务。据该航空公司称，会员网站的故障始于当地时间周六上午，导致已登录的用户无法进行预订或使用在线值机服务。公司表示，目前没有迹象表明此次疑似网络攻击导致了数据泄露。",
-      "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/167.htm",
-      "importance": "low",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "消息称三星会长李在镕长女李元珠已入职谷歌，担任数据科学家",
-      "summary": "IT之家 12 月 13 日消息，据《Korea JoongAng Daily》报道，业界消息人士当地时间周六透露，三星电子执行会长李在镕的长女李元珠（Lee Won-ju）已入职谷歌，担任数据科学家。该职位主要负责分析海量数据，从中提取可用于商业决策或产品开发的洞察与信息。据消息人士称，李元珠（英文名 Madison Lee）本周早些时候已在位于美国加利福尼亚州山景城的这家美国科技巨头总部开始工作。李元珠在芝加哥全球西蒙斯中心实习期间的介绍据IT之家了解，李元珠出生于 2004 年，曾就读于韩国首尔龙山国际学校以及美国知名私立学校乔特罗斯玛丽霍尔中学（Choate Rosemary Hall），随后进入美国芝加哥大学攻读数据科学专业，并于今年早些时候毕业。据报道，在大学就读期间，她曾在高通（Qualcomm）等美国芯片制造商实习，并参与了多个数据科学项目。",
-      "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/159.htm",
-      "importance": "low",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "“羽量级”轻薄：戴尔 Alienware TGA 2026 预热游戏本新品",
-      "summary": "IT之家 12 月 13 日消息，Dell（戴尔）Alienware（外星人）在 TGA 2026 颁奖典礼释出超便携游戏笔记本电脑预告。这款产品延续了标志性的 AW30 设计语言，拥有流线型纤薄轮廓，更多详情将于 2027 年 1 月公布。Alienware 当前的游戏本产品矩阵相对传统，主要为较大、较厚的机型，新产品线将为用户提供更为丰富的选择。IT之家注意到，Alienware 在 CES 2026 上预告过机身厚度约 17mm 的全新超薄游戏笔记本。该机型提供 14\" / 16\" 双版本，搭载 NVIDIA 独立显卡，16\" 款的整机体积仅约 Area-51 的一半。但那之后没有了下文。此外，曾有传言称戴尔开发了搭载 NVIDIA RTX Spark 处理器的 Alienware 笔记本电脑。",
-      "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/158.htm",
-      "importance": "low",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "《控制：共振》免费试玩版上线 Steam，可体验训练竞技场及游戏独立剧情任务“天坑”",
-      "summary": "IT之家 12 月 13 日消息，Remedy Entertainment 现已在 Steam 平台推出《控制：共振》免费试玩版，玩家可以体验这款动作角色扮演游戏的开篇内容，并在完成首个主线任务后，解锁特别设置的训练竞技场，以及颇受玩家好评的独立剧情任务“天坑”。据介绍，试玩版提供两种难度选项，玩家可以选择便于专注体验剧情的“故事模式”，降低战斗难度，也可以选择提供标准战斗挑战的“普通模式”。完成首个主线任务“醒来”后，还能解锁两项额外内容。其中，训练竞技场位于疏散区内，玩家可以在专用场地尝试不同装备搭配、挑战各类敌人，并体验游戏中的超自然能力。独立剧情任务“天坑”则融合了剧情叙事、激烈的近身战斗以及扭曲现实的视觉效果，为玩家提供不同于主线流程的体验。此外，玩家购买游戏完整版后，可以继承试玩版中完成“醒来”任务时的存档，继续推进主线剧情。不过，",
-      "module": "tools",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/041/152.htm",
+      "title": "Oey! by VoiceTaking",
+      "summary": "Meeting notes with AI buddies, plus a one-line journal Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/voicetaking",
       "importance": "low",
       "date": "2026-12-13"
     },
@@ -520,17 +872,6 @@
       "date": "2026-12-12"
     },
     {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-      "summary": "把自家生态整闭环了…",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516677.html",
-      "importance": "low",
-      "date": "2026-12-12"
-    },
-    {
       "id": "v4-aHR0cHM6Ly90ZWNo",
       "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
       "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
@@ -543,69 +884,25 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Free AI Mastering",
-      "summary": "AI mastering that runs in your browser – no upload to master Discussion | Link",
+      "title": "Filament",
+      "summary": "The free group chat for friends and their agents Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "url": "https://www.producthunt.com/products/filament-3",
       "importance": "low",
       "date": "2026-12-12"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "LittlePost",
-      "summary": "Talk to your phone, and a real photo postcard is mailed Discussion | Link",
+      "title": "SocialInbox",
+      "summary": "Read Threads and X in a Gmail- or Outlook-style inbox Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/littlepost",
+      "url": "https://www.producthunt.com/products/socialinbox",
       "importance": "low",
       "date": "2026-12-12"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "summary": "SenseNova Realita",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516571.html",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "summary": "“部分前沿研究能力超出预期”",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516558.html",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516554.html",
-      "importance": "low",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "summary": "攻坚整机推理、端云协同与内生安全三道关",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516549.html",
-      "importance": "low",
-      "date": "2026-12-11"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
@@ -686,23 +983,34 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Aucert",
-      "summary": "AI experts that test your mobile app on every build Discussion | Link",
+      "title": "Instinct app",
+      "summary": "Message-first personal AI agent, now with its own app Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/aucert",
+      "url": "https://www.producthunt.com/products/instinct-3",
       "importance": "low",
       "date": "2026-12-11"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "DocsAlot Support Widget",
-      "summary": "AI support answers from your docs, right on your website Discussion | Link",
+      "title": "Ralio",
+      "summary": "Guardrails, identity and audit for AI agent payments Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/docsalot-2",
+      "url": "https://www.producthunt.com/products/ralio",
+      "importance": "low",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Voyager",
+      "summary": "The AI studio for video, animation, music and 3D Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/voyager-8",
       "importance": "low",
       "date": "2026-12-11"
     },
@@ -773,57 +1081,35 @@
       "date": "2026-12-10"
     },
     {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "module": "industry",
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Brandy",
+      "summary": "See what ChatGPT, Gemini and Perplexity say about you Discussion | Link",
+      "module": "community",
       "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "importance": "low",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "module": "industry",
-      "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "importance": "low",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "module": "industry",
-      "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "importance": "low",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "module": "industry",
-      "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/brandy-6",
       "importance": "low",
       "date": "2026-12-10"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Gemini Transcribe 1 &amp; Live 1",
-      "summary": "Google's speech-to-text for live calls and long recordings Discussion | Link",
+      "title": "Alrighty",
+      "summary": "A 10x better email experience Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/gemini-6",
+      "url": "https://www.producthunt.com/products/alrighty",
+      "importance": "low",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Website Conversion Audit",
+      "summary": "Find where your site loses conversions (5 minutes AI audit). Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/website-conversion-audit",
       "importance": "low",
       "date": "2026-12-10"
     },
@@ -840,80 +1126,58 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "ScrubiMail",
-      "summary": "Validate emails, before you send them Discussion | Link",
+      "title": "CodeRabbit v2 Review Harness",
+      "summary": "Pay-per-review AI code checks with deeper codebase tracing Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/scrubimail",
+      "url": "https://www.producthunt.com/products/coderabbit",
       "importance": "low",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "BrewPing",
-      "summary": "Control coding agents from your phone over your LAN Discussion | Link",
+      "title": "Arcjet",
+      "summary": "One set of rules for every AI agent your company runs Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/brewping",
+      "url": "https://www.producthunt.com/products/arcjet",
       "importance": "low",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Matter Mail",
-      "summary": "Swipe through new mail and keep ongoing emails together Discussion | Link",
+      "title": "own.page 2.0",
+      "summary": "Paste one link. AI builds your bento link in bio Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/matter-mail",
-      "importance": "low",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "ArtifactKit",
-      "summary": "One home for the artifacts you make with any AI agent Discussion | Link",
-      "module": "community",
-      "region": "global",
-      "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/artifactkit",
+      "url": "https://www.producthunt.com/products/own-page",
       "importance": "low",
       "date": "2026-12-04"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Google MedGemma 2",
-      "summary": "Google's open health AI model that runs on a phone Discussion | Link",
+      "title": "Jason AI GTM Harness",
+      "summary": "A GTM team of nine specialists inside your AI agent Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/google",
+      "url": "https://www.producthunt.com/products/reply-io",
       "importance": "low",
       "date": "2026-12-03"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Termphin",
-      "summary": "SSH sessions that survive anything, on every device Discussion | Link",
+      "title": "DFIRST",
+      "summary": "One shared Claude Code agent for marketing teams Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/termphin",
+      "url": "https://www.producthunt.com/products/dfirst",
       "importance": "low",
       "date": "2026-11-30"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Treehouse",
-      "summary": "A shared folder for your team and your AI agents Discussion | Link",
-      "module": "community",
-      "region": "global",
-      "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/treehouse-2",
-      "importance": "low",
-      "date": "2026-11-27"
     },
     {
       "id": "v4-aHR0cHM6Ly9zeW5j",
