@@ -3,45 +3,77 @@
     "title": "AI Pulse",
     "subtitle": "全球 AI 资讯每日聚合",
     "description": "国内 + 国际 | 行业动态 | 技术进展 | 社区洞察 | 工具与应用",
-    "lastUpdate": "2026-12-18",
-    "updatedAt": "2026-12-18T00:14:08.517Z",
+    "lastUpdate": "2026-12-19",
+    "updatedAt": "2026-12-19T00:07:33.933Z",
     "version": "4.0"
   },
   "hotKeywords": [
     {
-      "name": "DeepSeek",
-      "count": 17
-    },
-    {
       "name": "之家",
-      "count": 13
+      "count": 18
     },
     {
       "name": "日消息",
-      "count": 13
+      "count": 18
     },
     {
-      "name": "MODEL",
-      "count": 12
+      "name": "Anthropic",
+      "count": 16
     },
     {
-      "name": "Claude",
-      "count": 11
+      "name": "OpenAI",
+      "count": 15
     },
     {
       "name": "MODELS",
-      "count": 9
+      "count": 12
+    },
+    {
+      "name": "DISCUSSION",
+      "count": 11
     },
     {
       "name": "Agent",
+      "count": 11
+    },
+    {
+      "name": "LINK",
+      "count": 10
+    },
+    {
+      "name": "POST",
       "count": 9
     },
     {
-      "name": "GOOGLE",
+      "name": "APPEARED",
+      "count": 9
+    },
+    {
+      "name": "RESEARCHERS",
+      "count": 9
+    },
+    {
+      "name": "MODEL",
       "count": 8
     },
     {
-      "name": "亿美元",
+      "name": "WORLD",
+      "count": 8
+    },
+    {
+      "name": "DeepSeek",
+      "count": 8
+    },
+    {
+      "name": "SYSTEMS",
+      "count": 8
+    },
+    {
+      "name": "CHINA",
+      "count": 7
+    },
+    {
+      "name": "CHATGPT",
       "count": 7
     },
     {
@@ -49,167 +81,223 @@
       "count": 7
     },
     {
-      "name": "LLM",
+      "name": "SYNCED",
       "count": 7
     },
     {
-      "name": "AGENTS",
+      "name": "OPPO",
       "count": 7
-    },
-    {
-      "name": "之家注",
-      "count": 6
-    },
-    {
-      "name": "亿元人民币",
-      "count": 6
-    },
-    {
-      "name": "ASTRA",
-      "count": 6
-    },
-    {
-      "name": "GALAXY",
-      "count": 6
-    },
-    {
-      "name": "YEAR",
-      "count": 6
-    },
-    {
-      "name": "CHINA",
-      "count": 6
-    },
-    {
-      "name": "WORK",
-      "count": 6
-    },
-    {
-      "name": "POST",
-      "count": 6
     }
   ],
   "news": [
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "近 130 亿美元收购引外界疑虑，英伟达承诺将维持 Hugging Face 中立性",
-      "summary": "IT之家 12 月 18 日消息，据彭博社今天（18 日）凌晨报道，为打消外界对斥资近 130 亿美元（IT之家注：现汇率约合 872.55 亿元人民币）收购 Hugging Face 的疑虑，英伟达承诺将维持后者的中立性。英伟达企业 AI 产品副总裁贾斯汀 · 博伊塔诺透露，尽管英伟达凭借在全球 AI 芯片市场的主导地位成为美国国会议员关注的焦点，但过去几周，政策制定者与公司沟通的意愿并无变化。在接受彭博社采访、谈及 Hugging Face 收购计划时，博伊塔诺被问及英伟达在此背景下面临哪些挑战，他回答道：“我觉得，新闻里报道的是一回事，公司的业务照常开展。说到底，关键是让人们信任这项技术。如果我们赢得不了人们对技术的信任，技术就很难得到广泛应用。”Hugging Face 成立于 2016 年，旗下平台，支持用户分享 AI 模型，供他人自由使用。英伟达 9 月宣布收购计划后，",
+      "title": "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半",
+      "summary": "IT之家 12 月 19 日消息，据路透社报道，当地时间 18 日，OpenAI 披露，研究人员让自家 AI 工具代为开展实验时，往往连 AI 做了哪些决定都说不清，其中甚至包括他们自己认为最重要的决定。调查结果揭示了 AI 行业一个可能日益突出的问题。随着自主智能体承担越来越多的 AI 研发工作，AI 技术研发中的更多关键决策最终可能由机器做出。OpenAI 在一项内部调查中邀请 94 名研究人员回答了共计 540 道选择题，考察他们是否清楚旗下 AI 编程工具 Codex 在近期某次工作中做了什么。涉及研究人员眼中最重要的决策时，即便只统计他们尝试作答的题目，正确率也只有 51%，随机猜测的正确率则为 33%。OpenAI 指出，重要研究结果还会经过额外核查。不计大型自动化任务，11 月 Codex 在研究设计方面做出的决策数量是 4 月的 16 倍，同期流量增至 4 月的 8 倍。",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/806.htm",
+      "url": "https://www.ithome.com/1/044/362.htm",
       "importance": "high",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
-      "summary": "IT之家 12 月 18 日消息，谷歌开发者博客昨日（12 月 17 日）发布博文，宣布携手英伟达、苹果、英特尔公司，增强跨平台端侧推理运行时 LiteRT，从而让 Gemma 4 在电脑上跑得更快、更省电。IT之家注：LiteRT 是 Google AI Edge 推出的跨平台端侧推理运行时，能让 AI 模型不必依赖云端，直接在手机、电脑等设备上运行。LiteRT 与芯片厂商合作，新增了三个桌面加速后端。开发者通过同一套可移植 API 调用它们，不用做厂商专属改写，也不用手动构建引擎。后端硬件主要成绩TensorRT RTX英伟达 RTX 显卡在 RTX 5080 上，64k 上下文的预填充比 llama.cpp 快 1.6 倍，解码快 1.4 倍，最高支持 256k 上下文Core AI苹果神经网络引擎在 M4 Pro 上，速度比 LiteRT 的 GPU 后端快 1.5 倍，",
+      "title": "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元...",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 19 日星期六，今天的重要科技资讯有：1. 123 云盘联合创始人致信用户：免费用户基础服务继续保留，在变化中寻找长久运营的平衡点123 云盘联合创始人称，最近围绕套餐权益、免费流量和文件取回等问题，收到了大量用户意见。由于宣传引导不足，部分用户产生误解，担心无法取回私人文件，甚至认为 123 云盘背离了初心。>> 查看详情2. 中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公布，“保安每天 60 元工资”不实中汽摩联发布事故情况说明，还原碰撞起火事故的救援时间线，回应救援不及时、救护车 15 分钟到达、保安每天 60 元工资等传言，并从四个方面逐项落地整改。>> 查看详情3. 股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/361.htm",
+      "importance": "high",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
+      "summary": "IT之家 12 月 19 日消息，Anthropic 前安全研究员姆里南克 · 夏尔马透露，他一度担心，Anthropic CEO 达里奥 · 阿莫迪对 OpenAI CEO 奥尔特曼的不信任，成了公司为加快开发进度、降低安全标准辩护的理由之一。据《商业内幕》今天（19 日）凌晨报道，曾任 Anthropic 安全防护研究团队负责人的夏尔马在提交给美国联邦法院的宣誓声明中写道，阿莫迪曾在 Slack 上发消息，称奥尔特曼“不是个好人”。这条消息以及与管理层的其他交流让他清楚地意识到，在 Anthropic 高管眼中，OpenAI 和奥尔特曼都不值得信任。“据我理解，正因如此，Anthropic 选择留在 AI 技术前沿，继续参与这场竞赛，试图通过比其他参与者更负责任的做法降低风险。说白了，我认为 Anthropic 追求的是‘更安全’，而不是‘安全’。",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/356.htm",
+      "importance": "high",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型深夜炸场",
+      "summary": "IT之家 12 月 19 日消息，北京时间今天（19 日）凌晨，OpenAI 正式推出 GPT-Live-1.2，这是 OpenAI 迄今最智能、声音最自然的语音模型，原生支持全双工视频。借助 GPT‑Live‑1.2，ChatGPT 可以同时听、说、看，与用户一来一往地自然交流，延续在早期 GPT‑Live 模型上熟悉的对话体验。实时视频特别适合提供分步指导、根据画面给出反馈，以及翻译书面文字。例如，你可以把摄像头对准正在组装的家具，每一步都能获得实时提示；也可以在出国旅行时翻译路牌上的文字。ChatGPT 能看到什么，始终由用户掌控。只有当开启实时视频、就身边的事物提问时，摄像头才会启用。用户还可以与 ChatGPT 共享手机屏幕，和它一起讨论屏幕上显示的内容，比如如何填写眼前的保险表格，或如何上手一款新应用。GPT‑Live‑1.2 在 ChatGPT 中新增了 15 种可选语音，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/346.htm",
+      "importance": "high",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
+      "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，报告称公司内部的 AI 智能体正越来越多地替研究人员“拿主意”，而且不少关键决策并未告知人类。IT之家附上相关截图如下：研究分析了 4 月 1 日至 11 月 30 日期间的 15 万个内部上下文窗口。结果显示，剔除批量工作流后，Codex 做出的研究设计决策在 4 月至 11 月增长 16 倍，同期流量只增长 8 倍。研究人员的对话中，有 20% 至少包含一项由智能体主导的设计决策。部分决策影响不小。在一个案例中，智能体擅自删除了预训练数据集中的全部多模态数据。在另一个案例中，它改动了强化学习训练的奖励形态。两次它都没有告知用户。对于较重要的决策，Codex 在最终回答中披露的比例不到一半。研究人员事后提出异议的决策约占 6%，但这并不代表决策质量高，也可能只是研究人员根本不知情。调查还发现，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/347.htm",
+      "importance": "high",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+      "summary": "IT之家 12 月 19 日消息，AI 公司 Anthropic 股价本周五股价收盘上涨 12%，市值首次突破 2 万亿美元（IT之家注：现汇率约合 13.43 万亿元人民币）大关。这也是其股价连续六天上涨后的结果。在美国东部时间 12 月 18 日周五 16 点（北京时间 12 月 19 日凌晨 5 点）美股收盘后，Anthropic 股价报收 155.07 美元（现汇率约合 1,041 元人民币）创新高，涨幅 12.78%。这是该公司上市以来第二大单日涨幅，上市以来最大单日涨幅是 11 月 30 日的 15.86%。市值达到 2.03 万亿美元（现汇率约合 13.63 万亿元人民币），这也是该公司市值首次突破 2 万亿美元（现汇率约合 13.43 万亿元人民币）大关。雅虎财经报道称，Anthropic 超越 Meta、博通和台积电，成为全球市值第七大上市公司，紧随 SpaceX 之后。",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/349.htm",
+      "importance": "high",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+      "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。该模型定价与上下文配置如下：输入：每百万 Tokens 1.5 美元（IT之家注：现汇率约合 10.1 元人民币）输出：每百万 Tokens 7.5 美元（现汇率约合 50.3 元人民币）Gemini Helium 拥有 100 万 Tokens 的上下文窗口。与上一代 Gemini Hydrogen 相比，Helium 性能更强、延迟更低、成本更优：在默认思考档位下，Helium 达到了 Hydrogen 的最高智能评分，同时输出 Tokens 消耗减少 40% 以上。谷歌内部实时编程测试显示，中等思考档位下，Helium 预计成本降低 20% 至 30%；在 xhigh 档位下，编程回合完成速度最高提升至 2 倍。",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/345.htm",
+      "importance": "high",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
+      "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表达与生成效率。 围绕这一模型，B站设计了面向昇腾 Atlas 800T A2 的原生训练技术方案，其自回归基座模型的训练链路覆盖前期数据预处理与后续大规模训练，各环节均基于昇腾 AI 基础软硬件平台完成。在性能优化方面，据介绍，团队按 M1 至 M5 的顺序逐项开展优化治理，最终 step 时间从 4.5316 s 降至 2.7531 s，吞吐从 56.49 提升至 92.99 samples/s，累计提升 64.61%。官方表示，IndexTTS 2.",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/341.htm",
+      "importance": "high",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
+      "summary": "IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告，92% 的欧洲受访者认为应主动放缓 AI 发展速度，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺牲发展速度。该报告由 IE 大学变革治理中心发布。调查于 2026 年 10 月开展，覆盖爱沙尼亚、法国、德国、意大利、荷兰、波兰、罗马尼亚、西班牙、瑞典、英国共 10 个欧洲国家，回收 3000 多份成年受访者样本，样本按年龄、性别、地区和教育水平做全国代表性抽样。报告披露的 AI 相关结论如下：90% 受访者认为当前 AI 投资热潮存在金融泡沫风险；76% 认为 AI 除少数具体场景外，尚未证明有意义的经济价值；81% 受访者更担心失去人类技能与自主权，而非错过 AI 带来的收益；",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/340.htm",
+      "importance": "high",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "任天堂 12 月 22 日首次揭晓《塞尔达传说》真人电影画面，2027 年 4 月 30 日上映",
+      "summary": "IT之家 12 月 18 日消息，任天堂今晚宣布，将于当地时间 12 月 22 日举行《塞尔达传说》真人电影特别直面会，届时将首次公开电影画面，让观众一窥真人电影呈现的海拉鲁世界。据任天堂介绍，本次发布会将展示电影相关影像，但官方尚未明确这些内容究竟是正式预告片，还是电影正片片段。按照公布的时间，北京时间为 12 月 22 日 22:00，IT之家届时将为大家带来详细报道。这部影片正式名称为《塞尔达传说》（The Legend of Zelda），没有副标题，计划于 2027 年 4 月 30 日全球上映，由索尼影业负责全球发行。该影片由韦斯 · 鲍尔（Wes Ball）执导，博 · 布拉加森（Bo Bragason）饰演塞尔达公主，本杰明 · 埃文 · 安斯沃思（Benjamin Evan Ainsworth）饰演林克。这是《塞尔达传说》游戏系列首次推出真人电影。",
       "module": "tech",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/801.htm",
+      "url": "https://www.ithome.com/1/044/334.htm",
       "importance": "high",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月",
-      "summary": "IT之家 12 月 17 日消息，据央视今日报道，湖南张家界市慈利县人民法院对利用 AI 造谣“张家界大峡谷玻璃桥坍塌”一案宣判。被告人马某某犯编造、故意传播虚假信息罪，被判处有期徒刑八个月。2026 年 4 月 26 日，一则“湖南张家界大峡谷玻璃桥垮塌”短视频在某视频平台发布后引发关注。视频显示，登桥平台与玻璃桥面衔接处断裂，大量游客四处奔跑避险，数名游客从桥面坠落。这段 13 秒视频带有坍塌声和尖叫声，配文“没事就别总想着出去玩了，还是家里安全”，并添加张家界相关话题词。视频播放量达 701.9 万次，获点赞 1.6 万、转发 1.2 万。经公安机关现场核查，张家界大峡谷玻璃桥未出现任何安全坍塌事故，视频系马某某利用 AI 技术编造。公安机关随后联系各大短视频平台下架管控相关视频。法院审理认为，马某某利用 AI 技术编造虚假险情并在信息网络上传播，严重扰乱社会秩序，",
+      "title": "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元",
+      "summary": "IT之家 12 月 18 日消息，智谱 12 月 18 日在港交所公告，董事会宣布，于 2026 年 12 月 18 日，公司根据 2026 年度股份激励计划授予涉及合共 840,964 股 H 股的奖励，该次授予需待激励对象接受后方可生效。激励对象的类别为员工参与者，奖励的购买价为每股 H 股人民币 0.1 元。上述奖励授予完成后，截至本公告发布之日，计划授权限额内尚有共计 42,536,834 股 H 股可供后续授予，其中针对服务提供者参与者的专项限额为 4,458,430 股 H 股。公告显示，授予日（12 月 18 日）H 股收盘价为每股 510.0 港元（IT之家注：现汇率约合 437 元人民币）；归属期为 25 至 61 个月，且需达成授予函规定的绩效目标。智谱称授予奖励有助于吸引及留住优秀人才，激励对象中均不包含公司董事、最高行政人员或主要股东，授予无需经股东批准。",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/776.htm",
+      "url": "https://www.ithome.com/1/044/332.htm",
       "importance": "high",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "打码快挡不住 AI 了！曝 GPT 6.3 Astra 可直接解析马赛克，并识别到文字信息",
-      "summary": "IT之家 12 月 17 日消息，OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力。而随着使用人数的增多，越来越多的“玩法”也被挖掘了出来，例如通过分析声音或动作轨迹判断用户写的字、20 分钟还原碎纸文件等。而据博主 @笪屹超人 今日分享，GPT 6.3 Astra 甚至可以直接解析马赛克，并准确识别到马赛克中的文字信息。相关操作仅用了 1 分 51 秒。不过该博主也补充，解析马赛克对于马赛克形式是有限制的，简单来说，像素越小，识别越准。马赛克单块尺寸 20×20 像素以上，无法识别。博主表示，为了安全性考虑，大家以后打码建议直接使用纯色不透明色块完整覆盖，或者有色块覆盖，或者先涂黑再打码。据IT之家此前报道，Arena 平台第 50 周（2026 年 12 月 7 日 ~12 月 13 日）大模型榜单显示，GPT-6.",
+      "title": "《2026 年中国游戏产业报告》发布：市场销售收入 3714.19 亿元、用户规模 6.87 亿均创历史新高",
+      "summary": "IT之家 12 月 18 日消息，2026 年度中国游戏产业年会在上海市徐汇区西岸国际会展中心举办，中国音像与数字出版协会游戏出版工作委员会主任委员敖然在会上正式对外发布了《2026 年中国游戏产业报告》。IT之家从报告获悉，2026 年，国内游戏市场实际销售收入 3714.19 亿元，同比增长 5.88%；用户规模 6.87 亿，同比增长 0.55%。市场收入和用户规模均创历史新高，增速较上年均有所回落。市场收入与用户规模同步增长主要得益于以下几点原因：一是移动游戏品质稳定，头部长青游戏运营持续优化，新品供给丰富；二是客户端游戏市场表现突出，双端互通产品带来收入增量；三是小程序游戏增长依旧强劲，进一步丰富市场收入构成；四是人工智能技术的应用提升了研发运营效率，为收入增长创造有利条件。2026 年，自主研发游戏国内市场实际销售收入 3238.27 亿元，同比增长 11.24%。",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/767.htm",
+      "url": "https://www.ithome.com/1/044/314.htm",
       "importance": "high",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Galaxy S26 系列国行版推送 One UI 9.0，三星宣布更多机型将陆续获得更新",
-      "summary": "IT之家 12 月 17 日消息，三星 Galaxy S26 系列国行版机型今日正式推送 One UI 9.0 大版本，带来了盖乐世 AI、三星健康、Bixby 等多项功能升级。三星 GALAXY 盖乐世官方订阅号今日也宣布了这一讯息，并表示 Galaxy S26 系列用户可以率先体验 One UI 9，更多机型将陆续获得更新推送。参考IT之家此前报道，今年 5 月，三星已正式发布 One UI 9.0 系统。该系统基于 Android 17 打造，带来全新界面设计、新功能以及多项改进。首批获得更新的机型为 Galaxy S26、S26+ 和 S26 Ultra（One UI 9 此前已随 Galaxy Z Fold8 Ultra、Fold8 和 Flip8 首发搭载）。另外，",
+      "title": "巨日禄创始人称“远离 Seedance 或许是唯一出路”，火山引擎回应称客户可自由切换模型、坚持开放合作",
+      "summary": "IT之家 12 月 18 日消息，AI 短剧工具巨日禄创始人杰夫今日在朋友圈发布长文《远离 Seedance 或许是唯一出路》，宣布将尽可能脱离字节跳动 Seed 系列视频模型，并直指字节在 AI 剧生态中“既当裁判又当运动员”，引发行业关注。据第一财经，火山引擎相关负责人回应称：视频生成和大模型行业是充分竞争的市场，任何客户都可以自由比较、自由切换模型。字节跳动各项业务坚持开放合作，抖音、红果等内容平台对广大创作者和机构保持开放，对模型和工具的选择权始终在客户手中。Seedance 也会保持开放合作。IT之家注意到，据智能涌现此前爆料，Seedance 客户包含多家头部互联网公司，从 Token 消耗和贡献收入来看，腾讯位列 Seedance 中国区客户前三，B站则进入前十。",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/747.htm",
+      "url": "https://www.ithome.com/1/044/311.htm",
       "importance": "high",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-      "summary": "",
+      "title": "新一代梅赛德斯-奔驰 S 级上市：Momenta R7 世界模型，101.60 万元起",
+      "summary": "IT之家 12 月 18 日消息，新一代梅赛德斯 - 奔驰 S 级轿车正式上市，共推出新一代 S 400 L 鎏金版与新一代 S 450 L 4MATIC 星铂版两款车型，厂商建议零售价分别为 101.60 万元和 120.50 万元。IT之家注意到，新车采用发光设计的星徽立标，与标配发光格栅搭配，新增晨雾灰色、绿砾石银色及 MANUFAKTUR 黑色星空漆，车身加长 14 毫米至 5304 毫米。座舱方面，新车标配由 14.4 英寸中央触控屏与 12.3 英寸前排乘客显示屏组成的超级屏，基于 MB.OS 架构打通智能座舱、辅助驾驶与车辆功能域，并支持 OTA 升级。依托豆包 AI 大模型，奔驰虚拟助手升级为专属 AI 管家。内饰饰件上，鎏金版标配高光黑色白杨木饰件，星铂版标配 MANUFAKTUR 带流线装饰的黑色钢琴漆饰件。前排主动式多仿形座椅内置 19 个调节电机与 6 种按摩模式；",
       "module": "industry",
       "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517765.html",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/309.htm",
       "importance": "high",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
-      "summary": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "summary": "大Bench理论是对的",
       "module": "tech",
       "region": "cn",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517693.html",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
       "importance": "high",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
-      "summary": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%",
-      "module": "community",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517675.html",
-      "importance": "high",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Anthropic launches quick write universal dictation through Claude desktop app",
-      "summary": "",
+      "title": "The shocking methane math of the data center boom",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to",
       "module": "industry",
       "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
       "importance": "high",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "How AI can revolutionize historical research",
-      "summary": "",
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "module": "tools",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "importance": "high",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "module": "industry",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "importance": "high",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "module": "tech",
       "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.ggd.world/p/how-ai-can-revolutionize-historical",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "importance": "high",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9uZXdz",
-      "title": "Ask HN: Is Anthropic the Paul Atreides of AI?",
-      "summary": "In Dune, Paul Atreides foresees a horrific future. He spends much of the story trying to avoid it, all while becoming the very reason it happens.I keep thinking about this whenever Anthropic releases a new model alongside a paper or an article explaining how dangerous it is.",
-      "module": "community",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://news.ycombinator.com/item?id=50941051",
-      "importance": "high",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
@@ -235,7 +323,7 @@
     },
     {
       "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
       "module": "tech",
       "region": "global",
@@ -246,7 +334,7 @@
     },
     {
       "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
       "module": "tech",
       "region": "global",
@@ -256,13 +344,13 @@
       "date": "2026-12-17"
     },
     {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "module": "industry",
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "NanoCorp",
+      "summary": "AI agents that build, launch and run your online business Discussion | Link",
+      "module": "community",
       "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/nanocorp",
       "importance": "high",
       "date": "2026-12-17"
     },
@@ -356,14 +444,47 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Oracle VirtualBox 开发团队几乎全部离开，前成员考虑接手维护",
-      "summary": "IT之家 12 月 17 日消息，据 Phoronix 今日报道，Oracle 虚拟机软件 VirtualBox 或将迎来社区分叉。VirtualBox 前开发者 Alexander Eichner 表示，部分前项目成员正在评估以新名称继续开发这款软件，希望延续过去二十多年积累的项目成果。不过，目前相关计划仍处于评估阶段。他在 VirtualBox 的 GitHub 项目页面发表个人声明称，Oracle 原开发团队几乎已经全部离开，项目目前基本处于维护模式。他表示，自己为团队过去二十年打造的产品感到骄傲，不希望看到它就此消亡。他表示，VirtualBox 的开源基础版本已经包含绝大多数用户需要的功能，目前闭源扩展包主要只剩下 Intel PXE ROM 和 OCI（IT之家注：Oracle Cloud Infrastructure）集成功能。",
+      "title": "Valve 开发者再为 AMD GCN 1.0 架构带来驱动更新，改善 HD 7000 / RX 200 系列显卡 Vulkan 支持能力",
+      "summary": "IT之家 12 月 19 日消息，据外媒 Tom’s Hardware 报道，Valve 开发者 Timur Kristóf 近日再次为已有 15 年历史的 AMD GCN 1.0 架构显卡带来驱动更新，进一步改善了部分 Radeon HD 7000 系列和 Radeon RX 200 系列显卡的 Vulkan 支持能力。据介绍，此次更新主要针对开源 Mesa 图形驱动中的 RADV 驱动进行改进，默认启用了受支持显卡的 Sparse Resources（稀疏资源）功能，同时修复了一项长期存在的缓存同步问题。此前该问题可能导致部分 GCN 1.0 架构显卡在运行游戏时出现卡死情况。公开信息显示，Sparse Resources 技术能够更高效地利用显存资源。如今游戏体积和纹理资源规模不断增长，而早期 GCN 1.0 消费级显卡通常仅配备 1GB 至 3GB 显存，",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/357.htm",
+      "importance": "medium",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台",
+      "summary": "IT之家 12 月 18 日消息，OpenCode 母公司 Anomaly 今日宣布推出免费 PDF 阅读与编辑工具 Darkline 并开源，支持 macOS、Windows、Linux 和 Web 平台，同时提供命令行工具（CLI）和 MCP 服务，方便开发者及 AI Agent 调用。据 Darkline 官网介绍，该工具支持 PDF 文档阅读、文本选择、全文搜索、页面编辑、内容标注、表单填写、电子签名以及扫描件 OCR 等功能。软件完全免费，不设订阅收费。Darkline 支持 Apple Silicon 和英特尔处理器的 macOS 设备，Windows 提供 x64、ARM64 安装版本及便携版本，Linux 则提供 AppImage、DEB、RPM 等安装包。值得关注的是，Darkline 将桌面端支持的功能同时提供为命令行指令，",
+      "module": "tools",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/339.htm",
+      "importance": "medium",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s",
+      "summary": "IT之家 12 月 18 日消息，据 Wccftech 今日报道，加州大学伯克利分校（UC Berkeley）研究团队推出了一种开源 AI 推理系统 FreeToken。该系统能够在单张工作站 GPU 上运行拥有 7530 亿参数的 MoE 大模型 GLM-5.2，同时还能让仅配备 8GB 显存的 RTX 4060 运行 350 亿参数的 MoE 模型，生成速度达 39.3 Token/s。FreeToken 的核心思路，是将 GPU 显存、CPU、系统内存以及 PCIe 总线视为一个协同工作的整体，而不是简单地将无法装入显存的模型层卸载到系统内存中。对于传统推理框架而言，当模型超出 GPU 显存容量时，频繁的数据传输可能造成性能瓶颈。FreeToken 则采用带宽自适应执行机制，持续根据设备实际可用资源，动态调整模型计算任务和专家模块的存储位置。",
       "module": "tech",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/740.htm",
+      "url": "https://www.ithome.com/1/044/304.htm",
       "importance": "medium",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27619",
+      "importance": "medium",
+      "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
@@ -388,48 +509,15 @@
       "date": "2026-12-17"
     },
     {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25198",
-      "importance": "medium",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25603",
-      "importance": "medium",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90ZWNo",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "module": "industry",
-      "region": "global",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "importance": "medium",
-      "date": "2026-12-16"
-    },
-    {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Caramel-2",
-      "summary": "A free, open source voice model that sounds very human Discussion | Link",
+      "title": "OpenQodex",
+      "summary": "Open source AI code review with your own AI subscription Discussion | Link",
       "module": "community",
       "region": "global",
       "source": "ProductHunt",
-      "url": "https://www.producthunt.com/products/caramel-2-3",
+      "url": "https://www.producthunt.com/products/openqodex",
       "importance": "medium",
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     },
     {
       "id": "builtin-6Zi/6YeM6aKG5oqV",
@@ -465,103 +553,301 @@
       "date": "2025-04-11"
     },
     {
-      "id": "v4-aHR0cHM6Ly9naXRo",
-      "title": "Claude × Codex: an MCP server that lets Claude draw via the Codex desktop app",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://github.com/x0doit/claude-codex-mcp",
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量",
+      "summary": "IT之家 12 月 18 日消息，超微电脑（Supermicro）于当地时间 12 月 17 日宣布面向 AI 数据中心领域推出新款 Petascale 全闪存存储服务器，支持在一台 4U 机箱中提供最高 20PB 的原始容量。据超微官方介绍，这款服务器最多支持 160 块 U.2 NVMe SSD，并额外提供 4 个 E1.S SSD 插槽。在搭配单盘容量为 122TB 的固态硬盘时，整机原始存储容量最高可达 20PB。硬件配置方面，该服务器搭载 AMD EPYC 9005 系列处理器，最高提供 96 核心，配备 12 个 DDR5 DIMM 内存插槽、3 个 PCIe 5.0 x16 扩展插槽，并集成双 10GbE 网络接口。IT之家注意到，这套 4U 存储系统能够整合一整组 42U 机架传统机械硬盘存储阵列的容量，使空间占用和电力需求最多降低 90%。系统最大功耗为 3200W。",
+      "module": "industry",
+      "region": "cn",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/333.htm",
       "importance": "low",
       "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限",
-      "summary": "IT之家 12 月 18 日消息，谷歌宣布，将为学校和家长提供更多管理学生 AI 功能的权限，允许他们选择关闭 Google 搜索中的 AI Overview、AI Mode 等功能。作为参考，谷歌此前要求“学校如果希望学生使用 Google 搜索，就必须同时接受相关 AI 功能”。此次调整与谷歌和美国联邦贸易委员会（FTC）达成的一项和解协议有关。谷歌同意支付 10 亿美元（IT之家注：现汇率约合 67.12 亿元人民币），以解决 FTC 对其 Gemini 及集成在 Google 搜索中的 Gemini 聊天机器人功能的相关指控。FTC 指出，谷歌此前默认向 13 岁以下儿童开启这些 AI 功能，却没有明确告知家长，也没有获得家长同意。该机构称，这是美国《儿童在线隐私保护法》（COPPA）相关规则实施以来，针对违规行为开出的最高金额罚款。谷歌表示，未来几个月内，",
+      "title": "OPPO：国内搭载 OPPO 闪充专利技术的汽车已超 4000 万辆，呈阶梯式快速增长态势",
+      "summary": "IT之家 12 月 18 日消息，OPPO 闪充生态大会今日在东莞滨海湾举行。IT之家获悉，截至 2026 年 12 月，国内搭载 OPPO 闪充专利技术的汽车已超 4000 万辆。官方称该数据呈阶梯式快速增长态势，并有望在中国车企出海、海外头部车企标配的带动下，迎来更强劲的发展势头。OPPO 闪充生态项目负责人郑毅成表示：“自 2018 年以来，OPPO 累计向 60 余家优秀企业开放闪充授权，覆盖家居、车载、办公等场景，其中车载场景是闪充生态规模化落地的重要支点之一。”延伸阅读VOOC 闪充技术自 2014 年商用；2020 年 OPPO 将 SUPERVOOC 超级闪充与 AIRVOOC 无线闪充技术开放至车载快充领域，并先后上车比亚迪、小鹏、理想、大众、本田、小米汽车等车型。该技术采用“低压直充”架构与五重安全防护体系，",
       "module": "industry",
       "region": "cn",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/805.htm",
+      "url": "https://www.ithome.com/1/044/319.htm",
       "importance": "low",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
-      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 18 日星期五，今天的重要科技资讯有：1. 苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期苹果更新 Apple 账户规则，中国大陆地区切换需绑定 +86 手机号，新增 90 天换区等待期，2027 年 1 月 21 日起生效，家人共享群组受影响。>> 查看详情2. 可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线DeepSeek 近日迎来功能上新，带来了“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。IT之家实测，DeepSeek“语音助手”功能支持音色更换，提供贝壳（百变活泼）、白浪（明朗坚定）、海星（俏皮甜美）和暗潮（低沉浑厚），并提供“智能搜索”功能开关。>> 查看详情3. 涉“幽灵外卖”，快手平台被罚没 4.17 亿元近期，",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "summary": "",
       "module": "tech",
       "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/803.htm",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
       "importance": "low",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押",
-      "summary": "IT之家 12 月 17 日消息，据《日经亚洲》今日报道，鸿海集团旗下 AI 服务器制造商工业富联子公司鸿佰科技解雇了数名涉嫌参与英伟达 B200 芯片盗窃事件的员工，涉案芯片数量达到近百颗。鸿海表示，鸿佰科技在发现货运数据存在异常、并观察到包括生产线员工在内的多名员工行为可疑后，启动内部调查并报警处理。鸿海发言人表示，公司发现异常后主动向警方报案，并全力配合调查，同时加强内部管理及安全管控机制。由于案件已经进入司法程序，公司暂不便透露更多细节，但强调目前整体营运正常，未受事件影响。中国台湾《中央社》报道称，鸿佰科技新竹湖口厂疑有近百片英伟达芯片失窃，涉案人员可能至少有 10 名主管及员工。初步估计涉案金额超过 2,000 万新台币（IT之家注：现汇率约合 404.8 万元人民币）。《联合报》进一步报道称，失窃芯片可能并非完整成品，而是生产线上的 GPU 半成品。",
-      "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/784.htm",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线",
-      "summary": "IT之家 12 月 17 日消息，DeepSeek 近日迎来功能上新，带来了“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。IT之家实测，DeepSeek“语音助手”功能支持音色更换，提供贝壳（百变活泼）、白浪（明朗坚定）、海星（俏皮甜美）和暗潮（低沉浑厚）四种音色，并提供“智能搜索”功能开关。值得一提的是，DeepSeek“语音助手”功能还接入了苹果 iOS 端的灵动岛 / 实时活动功能，可在锁屏等界面挂断和关闭麦克风。安卓阵营这边，DeepSeek 也接入了荣耀灵动胶囊、小米超级岛等。",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "summary": "Livo要做仿生大脑。",
       "module": "tech",
       "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/783.htm",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
       "importance": "low",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "摩根大通推出全新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体，能模仿顶级银行家工作方式",
-      "summary": "IT之家 12 月 17 日消息，据外媒 CNBC 今天报道，摩根大通正在推出全新 AI 平台。该机构近 1.1 万名财富管理顾问，每人都能分到 25 个专业智能体。摩根大通私人银行 AI 与创新负责人穆 · 哈利法表示，这些智能体将与财管顾问合作完成大部分工作，包含贷款或授信额度审批、投资组合分析、信托管理和税务策略制定等。哈利法说道：“在用户看来，这只是一个工具，但其背后实际上有超过 25 个智能体，每个智能体都具备不同的能力。”这些智能体将帮助摩根大通员工处理最消耗时间的任务，让他们将更多时间放在服务客户、拓展业务上。并且 AI 智能体还能参考顶尖银行家的工作方式，为员工提供建议。从长远来看，这套系统将加快新员工和初级银行家的成长速度，帮助他们更好应对错综复杂的业务体系。并且银行也有望降低对个别明星员工的依赖，增强竞争优势。据IT之家了解，",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths",
+      "module": "tech",
+      "region": "global",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27260",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Reliable Activation Steering under Sampling",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27282",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27320",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27408",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27429",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27533",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "acumen: optimizing package-specific agentic skills",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27552",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27557",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27575",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27611",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27668",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27692",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Inference Scaling",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27736",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27764",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27786",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27839",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27871",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9hcnhp",
+      "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
+      "summary": "",
+      "module": "tech",
+      "region": "global",
+      "source": "Arxiv AI",
+      "url": "https://arxiv.org/abs/2612.27884",
+      "importance": "low",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
       "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/779.htm",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "importance": "low",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "网易《逆水寒》手游全新 DIY【拼豆】玩法即将上线：伏羲 AI 加持，拼完还能戴身上",
-      "summary": "IT之家 12 月 17 日消息，网易《逆水寒》手游今日官宣，全新 DIY【拼豆】玩法即将上线。12 月 25 日新版本上线当天，即可免费获取佩饰「拼豆小笺」，开启拼豆玩法。从一颗颗豆子的颜色，到整幅图案的设计，再到最后的熨烫定型，现实里拼豆的快乐，都在游戏中进行了还原。玩家只需消耗【轻容染】，就能按自己的创作需求，自由选择 16×16、32×32、64×64 三种规格的豆板，尽情开拼。（16×16、32×32、64×64 三种规格的画板将分别消耗 2/3/4 个轻容染，且不同规格最终生成的配饰模型大小也有所不同。）此外，逆水寒还给玩家请来拼豆搭子 —— 伏羲 AI，可帮玩家一键生成拼豆作品。只需上传一张喜欢的图片，伏羲 AI 就能协助玩家将图片转化为拼豆图案，点击【自动拼豆】后智能填色。比如，打开手机相册，随手翻出一张自家宠物的照片，交给伏羲 AI，就可以获得一只可以随身携带的像素小猫。",
-      "module": "tools",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/772.htm",
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "module": "tech",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "importance": "low",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "先进芯片没电也得歇菜：国家能源局预计 2030 年全国算力或将“吃”掉 8 个三峡大坝",
-      "summary": "IT之家 12 月 17 日消息，据澎湃新闻报道，人工智能快速扩张对电力系统提出了新挑战：以美国为典型，制约因素来自电力供应能力不足，电力基础设施建设滞后于算力扩张，是“算在等电”。近日在《财经》年会“人工智能时代的能源挑战”论坛上，多位行业人士集中讨论了算力扩张与电力系统的对接问题。国家能源局预计，到 2030 年，中国算力用电量将达到 8000 亿千瓦时，约占全社会用电量的 6%。8000 亿千瓦时，相当于 8 个三峡电站的年发电量。如何使电力供应规模和建设节奏与算力发展相匹配，是算电协同的重要议题。电力规划设计总院副院长饶建业对此解释称，8000 亿的电量是现阶段电力规划所考虑的基础保障规模，而非上限。随着芯片能效持续提升，算力规模与用电需求并非等比例增长。同时，随着算力规模基数扩大，行业增速也将发生变化，不能简单以当前算力的短期高速增长来线性推算未来的用电需求，",
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
       "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/771.htm",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "美光 6 亿美元牵手 Wolfspeed，联合开发 300mm 碳化硅方案",
-      "summary": "IT之家 12 月 17 日消息，美光与 Wolfspeed 今日宣布一项总额 6 亿美元（IT之家注：现汇率约合 40.27 亿元人民币）的多年期战略合作，其中包含 2 亿美元（现汇率约合 13.42 亿元人民币）股权投资，旨在推进下一代半导体技术、加速面向 AI 数据中心的创新，并强化美国本土制造能力。据双方公告，合作聚焦开发 300mm 碳化硅（SiC）方案，用于解决先进封装中的散热问题，主要面向 AI 数据中心及其他高能耗应用；双方另拟在美国本土推进氮化镓（GaN）功率半导体开发。据公告，6 亿美元（现汇率约合 40.27 亿元人民币）交易由三部分构成：联合开发协议、美光对 Wolfspeed 普通股（含预融资权证）的股权投资，以及 Mohawk Valley Fab 富余洁净室空间与未开发土地的租赁安排。2 亿美元（现汇率约合 13.42 亿元人民币）股权部分较市价溢价 20%；",
-      "module": "industry",
-      "region": "cn",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/043/768.htm",
-      "importance": "low",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
@@ -587,545 +873,6 @@
     },
     {
       "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517780.html",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
-      "summary": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级",
-      "module": "tech",
-      "region": "cn",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517687.html",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "The year AI blindsided math [video]",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.youtube.com/watch?v=-cc1C_UGvjU",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9wZXRh",
-      "title": "Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9wYXBl",
-      "title": "Great Minds Shouldn't Think Alike: Why AI Needs Many Ways of Learning",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "\"Using AI is mandatory. Refusing has consequences.\"",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "No More Engine Support: Turning Any PyTorch Model into Fast LLM Inference",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://arxiv.org/abs/2612.18018",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9naXRo",
-      "title": "Eggshell – Agent memory as an incremental work cache, zero LLM calls (Lean 4)",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://github.com/momonpya/eggshell",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Sophie Rain Made $120M on OnlyFans. Will AI Take Her Job?",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly91bmVt",
-      "title": "Checkpoint Forensics 2: Blackwell Clusters, Disguised B300s, 6 Chinese AI Labs",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9haWF1",
-      "title": "Show HN: A free starter kit for getting real use from AI at work (no coding)",
-      "summary": "",
-      "module": "community",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://aiautomationforbeginners.com",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9vcGVu",
-      "title": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9naXRo",
-      "title": "Mlp3ds: A neural network library in C99 that trains on the Nintendo 3DS",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://github.com/0xPayne/mlp3ds",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9uZXdz",
-      "title": "Ask HN: Is true privacy shot with AI?",
-      "summary": "With some of the recent advancements of AI with the latest GPT model, is privacy even possible. It can see what we text on phones, read lips. On top of that there constant stream of vulnerabilities even if you had the most up to date software there might be a zero day lurking. What are things we can do to protect our point?",
-      "module": "community",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://news.ycombinator.com/item?id=50943354",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "AI cyberattacks will be good for software engineers",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9jb25q",
-      "title": "Claude Conjectures",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://conjectures.claude.com/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "'Deepfake' among 100 new AI terms developed for British Sign Language (BSL)",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.bbc.com/news/articles/c6kg7leedxvlo",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9naXRo",
-      "title": "Afaia: Agentic Framework for AI-Driven Analysis",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://github.com/rodispantelis/AFAIA",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93aG9p",
-      "title": "Marshall AI",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://whoismarshall.com/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Google's AI traffic light project now covers 44 Seattle intersections",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9jb3J5",
-      "title": "AI companies said the quiet part out loud",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9naXRo",
-      "title": "Open-Source: Remove ?googsrc=AI-UK from URL Chrome extension",
-      "summary": "",
-      "module": "tools",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://github.com/michael-sumner/remove-googsrc-ai-uk-chrome-extension",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hZ2Vu",
-      "title": "AgentID – Shared MCP rooms where Claude Code and Codex hand off work",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://agentid.live",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9icmlj",
-      "title": "Brickadia Blog: Lego-style Large scale procedural voxel terrain generation",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://brickadia.com/blog/devlog-9-large-scale-terrain-generation/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Connect YNAB to ChatGPT, Claude, and Gemini",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.ynab.com/whats-new/connect-ynab-to-chatgpt-claude-gemini",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9iYXJl",
-      "title": "Bare Metal Brawl- Deterministic 16bit robot arena where your LLM designs the bot",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://baremetalbrawl.co.uk/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9nYjEw",
-      "title": "Show HN: Highly available and reliable GB10 machines at INR pricing",
-      "summary": "",
-      "module": "community",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://gb10.in/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Justice Department Hit in AI-Powered Cyberattack Wave",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9ibG9n",
-      "title": "AI 10x in 2027",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcG5l",
-      "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales",
-      "summary": "",
-      "module": "industry",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9naXRo",
-      "title": "Show HN: Lifefetch, a Rust fetch CLI for hardware era and local LLM fit",
-      "summary": "",
-      "module": "community",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://github.com/bhanuprassad/lifefetch",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Could There Be Just Six Months Before the AI Takeover Begins?",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9jbGF1",
-      "title": "MCP events are now in beta in Claude Code",
-      "summary": "",
-      "module": "tools",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90d2l0",
-      "title": "AI can make you 1k ads, but not the connection to your customer",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://twitter.com/ecombreaker/status/2133408846182060323",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9kZW1v",
-      "title": "Show HN: Mythra – Open-Source AI Production Studio Demo",
-      "summary": "",
-      "module": "community",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://demo.mythra.tech/login",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9naXRo",
-      "title": "Cxc lets Claude Code and Codex work on a task together",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://github.com/dims/cxc/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "Perplexity for Engineering – AI Coding Agents for Your Stack",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.perplexity.ai/hub/solutions/engineering",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9haWJl",
-      "title": "What do Americans gain from frontier AI?",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://aibenefits.github.io/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9xdWFj",
-      "title": "Shown HN: Quackle -- Let everyone text your AI assistant",
-      "summary": "",
-      "module": "tools",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://quackle.io/",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Aces: Specializing Query Engines with AI Agents",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://arxiv.org/abs/2612.26905",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Sail-x86: Formalizing x86-64 Full-System Execution and Machine-Code Verification",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://arxiv.org/abs/2611.40606",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9zdW5j",
-      "title": "Show HN: Connect your saved links, PDFs, and notes to Claude and Cursor via MCP",
-      "summary": "",
-      "module": "community",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://sunchay.com/features/mcp",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly90aGlu",
-      "title": "Does AI have a 3D printing problem?",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://thinkinganddata.substack.com/p/does-ai-have-a-3d-printing-problem",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
-      "title": "The day mathematics changed: the AI crisis [video]",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9heGVs",
-      "title": "Axelera AI Unveils Titania Architecture: HPC-Class AI Responsiveness",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-AI",
-      "url": "https://axelera.ai/news/axelera-ai-unveils-titania-architecture-hpc-class-ai-responsiveness-without-liquid-cooled-racks-targeting-110b-underserved-market",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9icml0",
-      "title": "Agent Apps: interoperable apps your personal agent can use",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-Dev",
-      "url": "https://brittany-ellich.offprint.app/a/3n4vg6pm7gl23-agent-apps-interoperable-apps-your-personal-agent-can-use",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9ibG9n",
-      "title": "Give the Agents the Whole Cloud",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-Dev",
-      "url": "https://blog.railway.com/p/railway-express-release",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9odWdn",
-      "title": "SmolSwarm: Teaching agents to collaborate through self-distillation",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "HackerNews-Dev",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly93d3cu",
       "title": "Why is the world so worried about China’s control of rare earths?",
       "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides",
       "module": "community",
@@ -1136,207 +883,9 @@
       "date": "2026-12-17"
     },
     {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25152",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25160",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25177",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25217",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25247",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25282",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25352",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25357",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25373",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25399",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25402",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Towards Pretraining and Scaling Pure Boolean Language Models",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25444",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Learning Latent Specifications from Structural Peers",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25449",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25463",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Can LLMs Plan Without PDDL Post-Training?",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25471",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "Aligning scientific language-model agents at methodological decision points",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25625",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "FEAL: The First Exam for Agentic Laboratories",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25628",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "v4-aHR0cHM6Ly9hcnhp",
-      "title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
-      "summary": "",
-      "module": "tech",
-      "region": "global",
-      "source": "Arxiv AI",
-      "url": "https://arxiv.org/abs/2612.25630",
-      "importance": "low",
-      "date": "2026-12-17"
-    },
-    {
       "id": "v4-aHR0cHM6Ly90ZWNo",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "module": "community",
       "region": "global",
       "source": "TechCrunch AI",
@@ -1358,7 +907,7 @@
     {
       "id": "v4-aHR0cHM6Ly90ZWNo",
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
       "module": "industry",
       "region": "global",
       "source": "TechCrunch AI",
@@ -1391,7 +940,7 @@
     {
       "id": "v4-aHR0cHM6Ly90ZWNo",
       "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude can also now live translate a conversation with another person",
+      "summary": "Claude can also now live translate a conversation with another person.",
       "module": "industry",
       "region": "global",
       "source": "TechCrunch AI",
@@ -1409,6 +958,193 @@
       "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
       "importance": "low",
       "date": "2026-12-17"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "Frontier labs aren&#8217;t opening up AI chatbots for user safety testing",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "module": "tools",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "importance": "low",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, &#8216;Who knew what and when?&#8217;",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "module": "industry",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "importance": "low",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly90ZWNo",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "module": "tech",
+      "region": "global",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "importance": "low",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Hebbian RUA",
+      "summary": "The fastest, simplest way to control robots with AI Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/hebbian-rua",
+      "importance": "low",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Murshid Browser",
+      "summary": "An open-source Arc alternative with WebBrain AI in ⌘T Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/murshid-browser",
+      "importance": "low",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Inflow AI",
+      "summary": "Bring AI to every text field for context aware output Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/meridian-16",
+      "importance": "low",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
+      "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because",
+      "module": "tech",
+      "region": "global",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "importance": "low",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping",
+      "module": "tech",
+      "region": "global",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "importance": "low",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Gesit",
+      "summary": "Hands, eyes and ears for any AI app, and for accessibility Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/gesit",
+      "importance": "low",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Habit Spatial",
+      "summary": "RL environments that train AI on 3D CAD and real physics Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/rtrvr-ai",
+      "importance": "low",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Agentcall",
+      "summary": "Your AI agents join meetings and speak 90+ languages Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "importance": "low",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "StackBlaze",
+      "summary": "Take AI-generated apps from prototype to production Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/stackblaze",
+      "importance": "low",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly93d3cu",
+      "title": "Copostr",
+      "summary": "Get a ton of content scheduled, from one AI interview Discussion | Link",
+      "module": "community",
+      "region": "global",
+      "source": "ProductHunt",
+      "url": "https://www.producthunt.com/products/copostr",
+      "importance": "low",
+      "date": "2026-11-16"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9zeW5j",
+      "title": "Which Agent Causes Task Failures and When?Researchers from PSU and Duke explores automated failure attribution of LLM Multi-Agent Systems",
+      "summary": "In recent years, LLM Multi-Agent systems have garnered widespread attention for their collaborative approach to solving complex problems. However, it's a common scenario for these systems to fail at a task despite a flurry of activity. The post Which Agent Causes Task Failures and When?Researchers from PSU and Duke explores automated failure attribution of LLM Multi-Agent Systems first appeared …",
+      "module": "tech",
+      "region": "cn",
+      "source": "机器之心",
+      "url": "https://syncedreview.com/2025/08/14/which-agent-causes-task-failures-and-whenresearchers-from-psu-and-duke-explores-automated-failure-attribution-of-llm-multi-agent-systems/",
+      "importance": "low",
+      "date": "2025-08-14"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9zeW5j",
+      "title": "Researchers from PSU and Duke introduce &#8220;Multi-Agent Systems Automated Failure Attribution",
+      "summary": "\"Automated failure attribution\" is a crucial component in the development lifecycle of Multi-Agent systems. It has the potential to transform the challenge of identifying \"what went wrong and who is to blame\" from a perplexing mystery into a quantifiable and analyzable problem The post Researchers from PSU and Duke introduce “Multi-Agent Systems Automated Failure Attribution first appeared on Sy…",
+      "module": "tech",
+      "region": "cn",
+      "source": "机器之心",
+      "url": "https://syncedreview.com/2025/06/16/researchers-from-psu-and-duke-introduce-multi-agent-systems-automated-failure-attribution/",
+      "importance": "low",
+      "date": "2025-06-16"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9zeW5j",
+      "title": "Adobe Research Unlocking Long-Term Memory in Video World Models with State-Space Models",
+      "summary": "By combining State-Space Models (SSMs) for efficient long-range dependency modeling with dense local attention for coherence, and using training strategies like diffusion forcing and frame local attention, researchers from Adobe Research successfully overcome the long-standing challenge of long-term memory in video generation.",
+      "module": "tech",
+      "region": "cn",
+      "source": "机器之心",
+      "url": "https://syncedreview.com/2025/05/28/adobe-research-unlocking-long-term-memory-in-video-world-models-with-state-space-models/",
+      "importance": "low",
+      "date": "2025-05-28"
+    },
+    {
+      "id": "v4-aHR0cHM6Ly9zeW5j",
+      "title": "Can GRPO be 10x Efficient? Kwai AI&#8217;s SRPO Suggests Yes with SRPO",
+      "summary": "Kwai AI's SRPO framework slashes LLM RL post-training steps by 90% while matching DeepSeek-R1 performance in math and code. This two-stage RL approach with history resampling overcomes GRPO limitations. The post Can GRPO be 10x Efficient? Kwai AI’s SRPO Suggests Yes with SRPO first appeared on Synced.",
+      "module": "tech",
+      "region": "cn",
+      "source": "机器之心",
+      "url": "https://syncedreview.com/2025/04/23/can-grpo-be-10x-efficient-kwai-ais-srpo-suggests-yes-with-srpo/",
+      "importance": "low",
+      "date": "2025-04-24"
     }
   ]
 }
